@@ -115,6 +115,8 @@ button.win:hover{transform:translateY(-4px);box-shadow:0 0 0 3px var(--stone),0 
 .card h2{font-size:clamp(23px,5.6vw,30px);font-weight:600;line-height:1.2;margin-bottom:16px}
 .pic{display:block;max-width:100%;max-height:min(46vh,340px);margin:0 auto 16px;border:2px solid var(--red);padding:4px;background:#fff7ec;object-fit:contain}
 .pic.ph{width:100%;padding:34px 10px;text-align:center;border-style:dashed;font-size:16px;opacity:.7}
+  .hint-img{display:block;max-width:100%;max-height:min(46vh,340px);margin:0 auto 16px;border:2px solid var(--red);padding:4px;background:#fff7ec;object-fit:contain}
+.hint-btn{display:block;margin:0 auto 16px;background:var(--wine);color:var(--cream);padding:9px 20px;font-size:19px;border:2px solid var(--gold)}
 .o{display:flex;gap:12px;width:100%;text-align:left;padding:11px 13px;margin-bottom:9px;border:2px solid var(--red);background:#fff7ec;font-size:21px;line-height:1.2}
 .o i{font-family:Oswald,sans-serif;font-style:normal;color:var(--red);min-width:18px}
 .o.good{background:var(--green);color:#fff;border-color:var(--green)}
@@ -136,6 +138,8 @@ button.win:hover{transform:translateY(-4px);box-shadow:0 0 0 3px var(--stone),0 
 <div class="tag" id="tag"></div><h2 id="q"></h2><div id="pic"></div><div id="opts"></div>
 <div class="row"><button class="b" id="rev">Rodyti atsakymą</button><button class="b alt" id="cls">Uždaryti</button></div>
 </div></div>
+  <div class="tag" id="tag"></div><h2 id="q"></h2>
+<div id="pic"></div><div id="hint"></div><div id="opts"></div>
 
 <script src="questions.js"></script>
 <script>
@@ -214,9 +218,31 @@ function show(ci,i){
   const c=QUIZ[ci],q=c.q[i];
   $("tag").textContent=`${c.name} · ${LV[q.l][1]} · ${LV[q.l][0]}`;
   $("q").textContent=q.q;
-  const pic=$("pic");pic.innerHTML="";
-  if(q.img){const im=new Image();im.className="pic";im.alt="";im.src=q.img;
-    im.onerror=()=>{im.remove();const p=document.createElement("div");p.className="pic ph";p.textContent="Čia bus nuotrauka: "+q.img;pic.appendChild(p)};pic.appendChild(im)}
+  const pic=$("pic");
+pic.innerHTML="";
+const hint=$("hint");
+hint.innerHTML="";
+
+function addImage(container,src,className){
+  const im=new Image();
+  im.className=className;
+  im.alt="";
+  im.src=src;
+  container.appendChild(im);
+}
+
+if(q.img)addImage(pic,q.img,"pic");
+
+if(q.hintImg){
+  const btn=document.createElement("button");
+  btn.className="hint-btn";
+  btn.textContent="Rodyti užuominą";
+  btn.onclick=()=>{
+    addImage(hint,q.hintImg,"hint-img");
+    btn.remove();
+  };
+  hint.appendChild(btn);
+}
   const box=$("opts");box.innerHTML="";
   const ans=document.createElement("div");ans.className="ans";ans.textContent=q.a;
   if(q.w&&q.w.length){
