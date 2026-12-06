@@ -1,20 +1,4 @@
-/* ============================================================
-   KLAUSIMAI – redaguok šį failą
-   ------------------------------------------------------------
-   Kiekvienas klausimas:
-     l:   sudėtingumas (1 = lengvas, 2 = vidutinis, 3 = sunkus)
-     q:   klausimo tekstas
-     a:   teisingas atsakymas
-     w:   neteisingi variantai (iki 3). Jei nenori variantų A–D,
-          tiesiog ištrink eilutę „w“ – bus rodomas tik atsakymas.
-     img: (nebūtina) nuotraukos kelias, pvz. "images/futbolas-1.jpg"
-          Nuotraukas dėk į aplanką „images“ šalia christmas-quiz.html
 
-   Variantai A–D rodomi atsitiktine tvarka.
-   Rekomenduojama: kiekvienai kategorijai po 6 klausimus
-   (2 lengvi, 2 vidutiniai, 2 sunkūs) – tiek langelių bus kalendoriuje.
-   Pakeitei klausimus? Paspausk „Pradėti iš naujo“ pagrindiniame ekrane.
-   ============================================================ */
 const QUIZ = [
 {name:"Muzika", icon:"music", q:[
  {l:1,q:"Kas dainuoja „All I Want for Christmas Is You“?",a:"Mariah Carey",w:["Céline Dion","Whitney Houston","Madonna"]},
@@ -34,7 +18,8 @@ const QUIZ = [
 ]},
 {name:"Futbolas", icon:"ball", q:[
  /* PAVYZDYS – pakeisk į savo nuotraukas ir atsakymus */
- {l:1,q:"Kuriam klubui priklauso ši kalėdinė reklama?",img:"images/futbolas-1.jpg",a:"Liverpool",w:["Arsenal","Manchester United","Chelsea"]},
+ {l:1,q:"Kuriam klubui priklauso ši kalėdinė reklama?",img:"Chels.png",
+hintImg:"Chels2.png",a:"Chelsea",w:["Crystal palace","Chesterfield","Everton"]},
  {l:1,q:"Kieno ši kalėdinė eglutė?",img:"images/futbolas-2.jpg",a:"Lionel Messi",w:["Cristiano Ronaldo","Neymar","Kylian Mbappé"]},
  {l:2,q:"Kuriam klubui priklauso ši kalėdinė reklama?",img:"images/futbolas-3.jpg",a:"Barcelona",w:["Real Madrid","Atlético Madrid","Sevilla"]},
  {l:2,q:"Kieno ši kalėdinė eglutė?",img:"images/futbolas-4.jpg",a:"Erling Haaland",w:["Harry Kane","Mohamed Salah","Bukayo Saka"]},
