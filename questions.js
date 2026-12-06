@@ -30,7 +30,7 @@ hintImg:"Chels2.png",a:"Chelsea",w:["Crystal palace","Chesterfield","Everton"]},
  {l:2,q:"Kuriam klubui priklauso ši kalėdinė reklama?",img:"images/futbolas-3.jpg",a:"Barcelona",w:["Real Madrid","Atlético Madrid","Sevilla"]},
  {l:2,q:"Kieno ši kalėdinė eglutė?",img:"images/futbolas-4.jpg",a:"Erling Haaland",w:["Harry Kane","Mohamed Salah","Bukayo Saka"]},
  {l:2,q:"Kieno ši kalėdinė eglutė?",img:"images/futbolas-4.jpg",a:"Erling Haaland",w:["Harry Kane","Mohamed Salah","Bukayo Saka"]},
- {l:3,q:"Kuriam klubui priklauso ši kalėdinė reklama?",img:"niceone.jpg",hintImg:"Chels2.png",a:"Liverpool",w:["Aston Villa","Brighton","Arsenal"]},
+ {l:3,q:"Kuriam klubui priklauso ši kalėdinė reklama?",img:"niceone.jpg",hintImg:"Niceone2.png",a:"Liverpool",w:["Aston Villa","Brighton","Arsenal"]},
   {l:3,q:"Kuriam klubui priklauso ši kalėdinė reklama?",img:"images/futbolas-5.jpg",a:"Ajax",w:["PSV","Benfica","Celtic"]},
  {l:3,q:"Kieno ši kalėdinė eglutė?",img:"images/futbolas-6.jpg",a:"Jude Bellingham",w:["Phil Foden","Rodri","Declan Rice"]}
 ]},
