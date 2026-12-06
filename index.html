@@ -25,10 +25,9 @@ h1 .big{display:block;font-weight:500;text-transform:uppercase;letter-spacing:.0
 .star{color:var(--gold);font-size:30px;line-height:1;animation:tw 2.4s ease-in-out infinite;margin-bottom:22px}
 @keyframes tw{50%{opacity:.35;transform:scale(.85)}}
 @keyframes glow{50%{filter:brightness(1.14)}}
-@keyframes sway{50%{transform:rotate(3deg)}}
 @keyframes smoke{0%{transform:translate(0,0) scale(.5);opacity:.7}100%{transform:translate(14px,-46px) scale(1.4);opacity:0}}
 
-/* ---------- THE HOUSE ---------- */
+
 .house{position:relative;margin:0 2%}
 .chim{position:absolute;left:12%;top:-30px;width:34px;height:44px;background-color:#9b4331;background-image:var(--brick);border-top:8px solid var(--stone)}
 .chim::before{content:"";position:absolute;left:-4px;right:-4px;top:-17px;height:10px;background:var(--snowc);border-radius:8px 8px 3px 3px}
@@ -43,7 +42,7 @@ h1 .big{display:block;font-weight:500;text-transform:uppercase;letter-spacing:.0
 .gf{align-items:flex-end;padding:44px 8% 0}
 .gar-sw{display:block;width:104%;margin:-34px -2% -30px;position:relative;z-index:3;pointer-events:none;height:auto}
 
-/* windows (clickable categories and decorative ones share this) */
+
 .win{position:relative;display:block;flex:0 0 28%;aspect-ratio:3/4.1;background:var(--stone);border-radius:18px 18px 0 0;box-shadow:0 0 0 3px var(--stone),0 0 0 5px rgba(90,21,14,.5);transition:transform .25s,box-shadow .25s}
 .win::before{content:"";position:absolute;z-index:4;top:-10px;left:-7px;right:-7px;height:12px;background:var(--snowc);border-radius:12px 12px 5px 5px}
 button.win:hover{transform:translateY(-4px);box-shadow:0 0 0 3px var(--stone),0 0 0 5px rgba(90,21,14,.5),0 0 22px 6px rgba(255,205,110,.55)}
@@ -67,7 +66,7 @@ button.win:hover{transform:translateY(-4px);box-shadow:0 0 0 3px var(--stone),0 
 .wr{position:absolute;z-index:3;left:50%;top:50%;width:70%;transform:translate(-50%,-50%);animation:sway 4s ease-in-out infinite;transform-origin:50% 0}
 .gf .win{margin-bottom:38px}
 
-/* door (7th category) */
+
 .doorw{position:relative;flex:0 0 34%}
 .bow{position:absolute;z-index:6;left:50%;top:-30px;width:46px;height:50px;transform:translateX(-50%)}
 .door{position:relative;display:block;width:100%;aspect-ratio:3/4.7;border-radius:80px 80px 0 0;background:linear-gradient(90deg,transparent 49%,#1d4a2e 49% 51%,transparent 51%),#3a7a52;box-shadow:0 0 0 8px var(--green);outline:3px dotted var(--cream);outline-offset:2px;transition:filter .25s}
@@ -79,13 +78,13 @@ button.win:hover{transform:translateY(-4px);box-shadow:0 0 0 3px var(--stone),0 
 .steps{position:relative;height:16px;margin:0 18%;background:var(--stone);border-bottom:3px solid var(--stone-d);z-index:2}
 .steps::before{content:"";position:absolute;left:-2%;right:-2%;top:-5px;height:7px;background:var(--snowc);border-radius:7px 7px 0 0}
 
-/* snowy ground */
-.snow{position:relative;background:var(--cream);height:110px;margin:-2px -14px 0;border-radius:50% 50% 0 0/36% 36% 0 0;padding-top:48px}
+
+.snow{position:relative;background:var(--cream);height:113px;margin:-5px -14px 0;border-radius:50% 50% 0 0/36% 36% 0 0;padding-top:48px}
 .snow svg{position:absolute;top:-44px}
 .snow .sn{left:5%;width:64px}.snow .tr2{right:6%;width:54px;top:-50px}
 .link{font-size:17px;color:var(--red);text-decoration:underline;text-underline-offset:3px}
 
-/* category page */
+
 .back{color:var(--gold);font-size:19px;margin-bottom:10px}
 .hd{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--cream);margin-bottom:14px}
 .hd svg{width:34px;fill:none;stroke:var(--gold);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
@@ -102,7 +101,7 @@ button.win:hover{transform:translateY(-4px);box-shadow:0 0 0 3px var(--stone),0 
 .d.open{background:#e7d5c2;box-shadow:inset 0 0 0 4px #e7d5c2,inset 0 0 0 5px var(--red),0 0 0 3px var(--stone)}
 .d.open span{font-size:40px;-webkit-text-stroke:0;color:var(--red)}
 
-/* question card */
+
 .ov{position:fixed;inset:0;background:rgba(40,8,4,.9);display:none;align-items:flex-start;justify-content:center;padding:14px;z-index:9;overflow:auto}
 .ov.on{display:flex}
 .card{background:var(--cream);color:var(--ink);border:3px solid var(--red);outline:3px solid var(--cream);outline-offset:-10px;max-width:560px;width:100%;margin:auto;padding:28px 26px;text-align:left;animation:pop .25s}
