@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kalėdinė Viktorina</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#5a150e;--red:#b32a1e;--cream:#f4e8da;--gold:#c9a24a;--green:#2f5d3a;--ink:#4a1510}
+*{box-sizing:border-box;margin:0}
+body{background:var(--wine);background-image:radial-gradient(circle,rgba(244,232,218,.45) 1px,transparent 1.6px),radial-gradient(circle,rgba(201,162,74,.4) 1px,transparent 1.6px);background-size:97px 97px,61px 61px;background-position:0 0,30px 40px;color:var(--cream);font-family:"Cormorant Garamond",Georgia,serif;min-height:100vh;overflow-x:hidden}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:5}
+#app{max-width:600px;margin:0 auto;padding:22px 14px 0;text-align:center;position:relative}
+h1{margin-bottom:8px}
+h1 .cap{display:block;font-family:Oswald,"Arial Narrow",sans-serif;font-weight:400;letter-spacing:.08em;text-transform:uppercase;font-size:clamp(24px,6.5vw,36px);line-height:1.1}
+h1 .big{display:block;font-weight:500;text-transform:uppercase;letter-spacing:.05em;font-size:clamp(38px,11vw,66px);line-height:1.05}
+.star{color:var(--gold);font-size:30px;line-height:1;animation:tw 2.4s ease-in-out infinite;margin-bottom:-6px}
+@keyframes tw{50%{opacity:.35;transform:scale(.85)}}
+.bld{position:relative;margin-top:10px}
+.roof{height:clamp(120px,28vw,160px);background:var(--cream);clip-path:polygon(9% 0,91% 0,100% 100%,0 100%);display:flex;justify-content:space-around;align-items:flex-end;padding:0 13% 12px;background-image:repeating-linear-gradient(90deg,transparent 0 11px,rgba(179,42,30,.3) 11px 12px)}
+.lights{position:relative;z-index:2;height:26px;margin:-12px 1% 0;border-bottom:2px solid var(--green);border-radius:0 0 50% 50%/0 0 100% 100%;display:flex;justify-content:space-between;padding:0 3%}
+.lights i{width:9px;height:12px;border-radius:50% 50% 55% 55%;margin-top:14px;animation:tw 2s ease-in-out infinite;box-shadow:0 0 6px currentColor}
+.lights i:nth-child(odd){margin-top:18px}
+.floor{background:var(--cream);margin:0 3%;padding:16px 14px 16px;display:grid;gap:12px;border-left:3px solid var(--red);border-right:3px solid var(--red)}
+.w{position:relative;aspect-ratio:1/1.1;background:var(--cream);border:2px solid var(--red);box-shadow:inset 0 0 0 4px var(--cream),inset 0 0 0 5px var(--red);color:var(--red);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;transition:transform .2s,background .2s}
+.w::before{content:"";position:absolute;top:-8px;left:-5px;right:-5px;height:11px;background:#fffdf8;border-radius:12px 12px 5px 5px;box-shadow:0 1px 0 rgba(179,42,30,.35)}
+.w:hover{transform:translateY(-3px);background:#fff7ec}
+.w.alt{background:var(--wine);color:var(--gold);box-shadow:inset 0 0 0 4px var(--wine),inset 0 0 0 5px var(--gold)}
+.w.alt:hover{background:#6e1c13}
+.w svg{width:clamp(26px,7vw,38px);height:auto;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.w .nm{font-size:clamp(13px,3.4vw,19px);font-weight:600;line-height:1;color:var(--ink)}
+.w.alt .nm{color:var(--cream)}
+.num{position:absolute;top:2px;left:7px;font-family:Oswald,sans-serif;font-size:14px;color:var(--gold);-webkit-text-stroke:.6px var(--red);paint-order:stroke}
+.w.done::after{content:"❄";position:absolute;right:6px;top:2px;font-size:14px;color:var(--green)}
+.w.alt.done::after{color:var(--cream)}
+.base{background:var(--cream);margin:0 3%;padding:14px 0 0;border:3px solid var(--red);border-bottom:0;display:flex;justify-content:center}
+.door{width:clamp(120px,30vw,155px);height:clamp(130px,32vw,170px);border:3px solid var(--red);border-bottom:0;border-radius:80px 80px 0 0;background:#fff7ec;color:var(--red);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:18px;font-weight:600;line-height:1}
+.door svg{width:64px;animation:sway 4s ease-in-out infinite;transform-origin:50% 0}
+@keyframes sway{50%{transform:rotate(3deg)}}
+.snow{background:var(--cream);height:100px;margin:0 -14px;border-radius:50% 50% 0 0/40% 40% 0 0;padding-top:30px}
+.link{font-size:17px;color:var(--red);text-decoration:underline;text-underline-offset:3px}
+.back{color:var(--gold);font-size:19px;margin-bottom:10px}
+.rows{background:var(--cream);color:var(--ink);padding:18px 16px 24px;border:3px solid var(--red);outline:3px solid var(--cream);outline-offset:-9px}
+.hd{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--cream);margin-bottom:14px}
+.hd svg{width:34px;fill:none;stroke:var(--gold);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.hd h1{font-weight:500;text-transform:uppercase;letter-spacing:.05em;font-size:clamp(34px,10vw,56px);line-height:1;margin:0}
+.lv{margin-top:18px}
+.lv:first-child{margin-top:0}
+.lv h3{font-weight:600;font-size:21px}
+.lv p{font-size:15px;opacity:.75;margin-bottom:10px}
+.pair{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;max-width:400px;margin:0 auto}
+.d{position:relative;width:calc(50% - 8px);aspect-ratio:1/1;background:var(--wine);color:var(--cream);border:2px solid var(--red);box-shadow:inset 0 0 0 4px var(--wine),inset 0 0 0 5px var(--gold);display:grid;place-items:center;transition:transform .2s}
+.d::before{content:"";position:absolute;top:-8px;left:-4px;right:-4px;height:10px;background:#fffdf8;border-radius:12px 12px 5px 5px;box-shadow:0 1px 0 rgba(179,42,30,.35)}
+.d:hover{transform:scale(1.04)}
+.d span{font-family:Oswald,sans-serif;font-size:clamp(46px,14vw,68px);color:var(--gold);-webkit-text-stroke:1.5px var(--cream);paint-order:stroke}
+.d.open{background:#e7d5c2;box-shadow:inset 0 0 0 4px #e7d5c2,inset 0 0 0 5px var(--red)}
+.d.open span{font-size:40px;-webkit-text-stroke:0;color:var(--red)}
+.ov{position:fixed;inset:0;background:rgba(40,8,4,.9);display:none;align-items:flex-start;justify-content:center;padding:14px;z-index:9;overflow:auto}
+.ov.on{display:flex}
+.card{background:var(--cream);color:var(--ink);border:3px solid var(--red);outline:3px solid var(--cream);outline-offset:-10px;max-width:560px;width:100%;margin:auto;padding:28px 26px;text-align:left;animation:pop .25s}
+@keyframes pop{from{transform:scale(.93);opacity:0}}
+.tag{font-family:Oswald,sans-serif;font-size:15px;color:var(--red);margin-bottom:8px}
+.card h2{font-size:clamp(23px,5.6vw,30px);font-weight:600;line-height:1.2;margin-bottom:16px}
+.pic{display:block;max-width:100%;max-height:min(46vh,340px);margin:0 auto 16px;border:2px solid var(--red);padding:4px;background:#fff7ec;object-fit:contain}
+.pic.ph{width:100%;padding:34px 10px;text-align:center;border-style:dashed;font-size:16px;opacity:.7}
+.o{display:flex;gap:12px;width:100%;text-align:left;padding:11px 13px;margin-bottom:9px;border:2px solid var(--red);background:#fff7ec;font-size:21px;line-height:1.2}
+.o i{font-family:Oswald,sans-serif;font-style:normal;color:var(--red);min-width:18px}
+.o.good{background:var(--green);color:#fff;border-color:var(--green)}
+.o.good i{color:#fff}
+.ans{display:none;background:var(--green);color:#fff;padding:12px 14px;font-size:22px;font-weight:600;margin-bottom:9px}
+.row{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.b{background:var(--wine);color:var(--cream);padding:9px 20px;font-size:19px;border:2px solid var(--gold)}
+.b.alt{background:transparent;color:var(--ink);border-color:var(--red)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="snow"></canvas>
+<div id="app"></div>
+<div class="ov" id="ov"><div class="card" role="dialog" aria-modal="true">
+<div class="tag" id="tag"></div><h2 id="q"></h2><div id="pic"></div><div id="opts"></div>
+<div class="row"><button class="b" id="rev">Rodyti atsakymą</button><button class="b alt" id="cls">Uždaryti</button></div>
+</div></div>
+
+<script src="questions.js"></script>
+<script>
+const IC={
+music:'<path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/>',
+film:'<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 3v18M16 3v18M4 8h4M4 12h4M4 16h4M16 8h4M16 12h4M16 16h4"/>',
+ball:'<circle cx="12" cy="12" r="9"/><path d="M12 8l3.5 2.5-1.3 4h-4.4l-1.3-4zM12 8V3M15.5 10.5L20 9M14.2 14.5l2.5 3.8M9.8 14.5l-2.5 3.8M8.5 10.5L4 9"/>',
+fork:'<path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M17 21V3c-2.5 1.5-3 5-3 8h3"/>',
+tree:'<path d="M12 3l5 6h-3l4 5h-4l4 5H6l4-5H6l4-5H7zM12 19v3"/>',
+glass:'<path d="M6 3h12M6 21h12M7 3c0 5 5 6 5 9s-5 4-5 9M17 3c0 5-5 6-5 9s5 4 5 9"/>',
+book:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 19V5M8 7h7"/>'};
+const svg=k=>`<svg viewBox="0 0 24 24" aria-hidden="true">${IC[k]||IC.tree}</svg>`;
+const LV={1:["1 taškas","Lengvas"],2:["2 taškai","Vidutinis"],3:["3 taškai","Sunkus"]};
+const KEY="kaledine-viktorina-v1";
+const $=id=>document.getElementById(id);
+let S=load();
+function load(){try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.d)return s}catch(e){}return{d:{}}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+const drawn=n=>S.d[n]||[];
+
+function home(){
+  const win=(c,i,alt)=>`<button class="w${alt?" alt":""}${drawn(c.name).length>=c.q.length?" done":""}" onclick="cat(${i})"><span class="num">${i+1}</span>${svg(c.icon)}<span class="nm">${c.name}</span></button>`;
+  const top=QUIZ.slice(0,3),rest=QUIZ.slice(3);
+  const bulbs=["#c9a24a","#e0463a","#6fae7b","#f4e8da"];
+  $("app").innerHTML=`<h1><span class="cap">Kalėdinė</span><span class="big">Viktorina</span></h1><div class="star">✦</div>
+  <div class="bld"><div class="roof">${top.map((c,i)=>win(c,i,i==1)).join("")}</div>
+  <div class="lights">${Array.from({length:16},(_,i)=>`<i style="background:${bulbs[i%4]};color:${bulbs[i%4]};animation-delay:${(i*.27)%2}s"></i>`).join("")}</div>
+  <div class="floor" style="grid-template-columns:repeat(${rest.length||1},1fr)">${rest.map((c,i)=>win(c,i+3,i%2==0)).join("")}</div>
+  <div class="base"><div class="door"><svg viewBox="0 0 60 60"><circle cx="30" cy="31" r="19" fill="none" stroke="#2f5d3a" stroke-width="9"/><circle cx="18" cy="23" r="2.4" fill="#b32a1e"/><circle cx="43" cy="38" r="2.4" fill="#b32a1e"/><circle cx="44" cy="23" r="2.4" fill="#c9a24a"/><circle cx="16" cy="40" r="2.4" fill="#c9a24a"/><path d="M30 11l-9-7v11zM30 11l9-7v11z" fill="#b32a1e"/><circle cx="30" cy="11" r="2.6" fill="#c9a24a"/></svg>Linksmų Kalėdų!</div></div></div>
+  <div class="snow"><button class="link" onclick="reset()">Pradėti iš naujo</button></div>`;
+}
+function cat(ci){
+  const c=QUIZ[ci],d=drawn(c.name);
+  let h=`<button class="back" onclick="home()">← Į kalendorių</button><div class="hd">${svg(c.icon)}<h1>${c.name}</h1></div><div class="rows">`;
+  [1,2,3].forEach(l=>{
+    const idx=c.q.map((q,i)=>i).filter(i=>c.q[i].l==l);
+    if(!idx.length)return;
+    const got=d.filter(i=>c.q[i].l==l);
+    h+=`<div class="lv"><h3>${LV[l][1]}</h3><p>${LV[l][0]} už teisingą atsakymą</p><div class="pair">`;
+    idx.forEach((_,k)=>{
+      h+=got[k]!==undefined?`<button class="d open" onclick="show(${ci},${got[k]})" aria-label="Peržiūrėti klausimą"><span>❄</span></button>`
+        :`<button class="d" onclick="draw(${ci},${l})" aria-label="Atidaryti langelį"><span>${l}</span></button>`});
+    h+=`</div></div>`});
+  $("app").innerHTML=h+`</div><div class="snow"></div>`;
+}
+function draw(ci,l){
+  const c=QUIZ[ci],used=new Set(drawn(c.name));
+  const pool=c.q.map((q,i)=>i).filter(i=>c.q[i].l==l&&!used.has(i));
+  if(!pool.length)return;
+  const i=pool[Math.floor(Math.random()*pool.length)];
+  (S.d[c.name]=S.d[c.name]||[]).push(i);save();
+  show(ci,i);
+}
+function show(ci,i){
+  const c=QUIZ[ci],q=c.q[i];
+  $("tag").textContent=`${c.name} · ${LV[q.l][1]} · ${LV[q.l][0]}`;
+  $("q").textContent=q.q;
+  const pic=$("pic");pic.innerHTML="";
+  if(q.img){const im=new Image();im.className="pic";im.alt="";im.src=q.img;
+    im.onerror=()=>{im.remove();const p=document.createElement("div");p.className="pic ph";p.textContent="Čia bus nuotrauka: "+q.img;pic.appendChild(p)};pic.appendChild(im)}
+  const box=$("opts");box.innerHTML="";
+  const ans=document.createElement("div");ans.className="ans";ans.textContent=q.a;
+  if(q.w&&q.w.length){
+    const o=[{t:q.a,ok:1},...q.w.map(t=>({t,ok:0}))];
+    for(let a=o.length-1;a>0;a--){const b=Math.floor(Math.random()*(a+1));[o[a],o[b]]=[o[b],o[a]]}
+    o.forEach((x,k)=>{const d=document.createElement("div");d.className="o";d.dataset.ok=x.ok;
+      d.innerHTML=`<i>${"ABCD"[k]}</i>`;const s=document.createElement("span");s.textContent=x.t;d.appendChild(s);box.appendChild(d)});
+  }else box.appendChild(ans);
+  $("rev").style.display="";
+  $("rev").onclick=()=>{box.querySelectorAll(".o[data-ok='1']").forEach(x=>x.classList.add("good"));ans.style.display="block";$("rev").style.display="none"};
+  $("cls").onclick=close;
+  $("ov").classList.add("on");$("ov").scrollTop=0;$("rev").focus();
+  window.CUR=ci;
+}
+function close(){$("ov").classList.remove("on");cat(window.CUR)}
+addEventListener("keydown",e=>{if(e.key=="Escape"&&$("ov").classList.contains("on"))close()});
+function reset(){if(confirm("Pradėti iš naujo? Visi langeliai vėl bus uždaryti.")){S={d:{}};save();home()}}
+
+if(typeof QUIZ==="undefined")$("app").textContent="Nerastas failas questions.js – jis turi būti tame pačiame aplanke.";
+else home();
+
+(function(){
+  const c=$("snow"),x=c.getContext("2d");let W,H;const F=[];
+  const size=()=>{W=c.width=innerWidth;H=c.height=innerHeight};size();addEventListener("resize",size);
+  for(let i=0;i<80;i++)F.push({x:Math.random()*W,y:Math.random()*H,r:1+Math.random()*3,s:.3+Math.random()*.9,d:Math.random()*6.3});
+  function tick(){x.clearRect(0,0,W,H);F.forEach(f=>{f.y+=f.s;f.d+=.012;f.x+=Math.sin(f.d)*.45;
+    if(f.y>H+6){f.y=-6;f.x=Math.random()*W}
+    x.fillStyle="rgba(255,255,255,"+(.5+f.r/7)+")";x.beginPath();x.arc(f.x,f.y,f.r,0,7);x.fill()});requestAnimationFrame(tick)}
+  if(!matchMedia("(prefers-reduced-motion:reduce)").matches)tick();
+})();
+</script>
+</body>
+</html>

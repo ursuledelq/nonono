@@ -1,0 +1,76 @@
+/* ============================================================
+   KLAUSIMAI – redaguok šį failą
+   ------------------------------------------------------------
+   Kiekvienas klausimas:
+     l:   sudėtingumas (1 = lengvas, 2 = vidutinis, 3 = sunkus)
+     q:   klausimo tekstas
+     a:   teisingas atsakymas
+     w:   neteisingi variantai (iki 3). Jei nenori variantų A–D,
+          tiesiog ištrink eilutę „w“ – bus rodomas tik atsakymas.
+     img: (nebūtina) nuotraukos kelias, pvz. "images/futbolas-1.jpg"
+          Nuotraukas dėk į aplanką „images“ šalia christmas-quiz.html
+
+   Variantai A–D rodomi atsitiktine tvarka.
+   Rekomenduojama: kiekvienai kategorijai po 6 klausimus
+   (2 lengvi, 2 vidutiniai, 2 sunkūs) – tiek langelių bus kalendoriuje.
+   Pakeitei klausimus? Paspausk „Pradėti iš naujo“ pagrindiniame ekrane.
+   ============================================================ */
+const QUIZ = [
+{name:"Muzika", icon:"music", q:[
+ {l:1,q:"Kas dainuoja „All I Want for Christmas Is You“?",a:"Mariah Carey",w:["Céline Dion","Whitney Houston","Madonna"]},
+ {l:1,q:"Kas atliko „White Christmas“ – parduodamiausią singlą istorijoje?",a:"Bing Crosby",w:["Frank Sinatra","Elvis Presley","Dean Martin"]},
+ {l:2,q:"Kokia grupė 1984 m. įrašė „Do They Know It’s Christmas?“",a:"Band Aid",w:["Live Aid","USA for Africa","Wham!"]},
+ {l:2,q:"Kas sukūrė baletą „Spragtukas“?",a:"Čaikovskis",w:["Stravinskis","Prokofjevas","Šopenas"]},
+ {l:3,q:"Kurioje šalyje 1818 m. pirmą kartą nuskambėjo „Tyli naktis“?",a:"Austrijoje",w:["Vokietijoje","Šveicarijoje","Italijoje"]},
+ {l:3,q:"Kuriais metais Dubline įvyko Hendelio „Mesijo“ premjera?",a:"1742",w:["1751","1720","1765"]}
+]},
+{name:"Filmai", icon:"film", q:[
+ {l:1,q:"Kuriame filme berniukas gina namus nuo vagių per Kalėdas?",a:"Vienas namuose",w:["Elfas","Grinčas","Poliarinis ekspresas"]},
+ {l:1,q:"Kuris aktorius suvaidino Badį filme „Elfas“?",a:"Will Ferrell",w:["Jim Carrey","Adam Sandler","Steve Carell"]},
+ {l:2,q:"Kaip vadinasi Grinčo šuo?",a:"Maksas",w:["Reksas","Badis","Tobis"]},
+ {l:2,q:"Kokia yra pirmoji Kalėdų dovana filme „Poliarinis ekspresas“?",a:"Rogių varpelis",w:["Bilietas traukiniui","Sniego rutulys","Auksinis švilpukas"]},
+ {l:3,q:"Kuriame 1983 m. filme Ralfis svajoja apie oro šautuvą?",a:"Kalėdų istorija",w:["Kalėdų atostogos","Gremlinai","Skrudžas"]},
+ {l:3,q:"Kas dainuoja Džeko Skeletono dainas filme „Košmaras prieš Kalėdas“?",a:"Danny Elfman",w:["Chris Sarandon","Tim Burton","Henry Selick"]}
+]},
+{name:"Futbolas", icon:"ball", q:[
+ /* PAVYZDYS – pakeisk į savo nuotraukas ir atsakymus */
+ {l:1,q:"Kuriam klubui priklauso ši kalėdinė reklama?",img:"images/futbolas-1.jpg",a:"Liverpool",w:["Arsenal","Manchester United","Chelsea"]},
+ {l:1,q:"Kieno ši kalėdinė eglutė?",img:"images/futbolas-2.jpg",a:"Lionel Messi",w:["Cristiano Ronaldo","Neymar","Kylian Mbappé"]},
+ {l:2,q:"Kuriam klubui priklauso ši kalėdinė reklama?",img:"images/futbolas-3.jpg",a:"Barcelona",w:["Real Madrid","Atlético Madrid","Sevilla"]},
+ {l:2,q:"Kieno ši kalėdinė eglutė?",img:"images/futbolas-4.jpg",a:"Erling Haaland",w:["Harry Kane","Mohamed Salah","Bukayo Saka"]},
+ {l:3,q:"Kuriam klubui priklauso ši kalėdinė reklama?",img:"images/futbolas-5.jpg",a:"Ajax",w:["PSV","Benfica","Celtic"]},
+ {l:3,q:"Kieno ši kalėdinė eglutė?",img:"images/futbolas-6.jpg",a:"Jude Bellingham",w:["Phil Foden","Rodri","Declan Rice"]}
+]},
+{name:"Virtuvė", icon:"fork", q:[
+ {l:1,q:"Koks itališkas saldus pyragas valgomas per Kalėdas?",a:"Panetonė",w:["Fokača","Čiabata","Grisinai"]},
+ {l:1,q:"Koks paukštis dažniausiai kepamas britų Kalėdų stalui?",a:"Kalakutas",w:["Fazanas","Antis","Putpelė"]},
+ {l:2,q:"Kiek patiekalų tradiciškai būna Kūčių stale?",a:"12",w:["7","9","14"]},
+ {l:2,q:"Kuri greito maisto grandinė yra Kalėdų tradicija Japonijoje?",a:"KFC",w:["McDonald’s","Burger King","Subway"]},
+ {l:3,q:"Koks portugalų žuvies patiekalas patiekiamas Kūčių vakarą?",a:"Bacalhau (sūdyta menkė)",w:["Sardinės ant grotelių","Jūros gėrybių ryžiai","Žuvienė"]},
+ {l:3,q:"Kaip vadinamas Kūčių gėrimas, daromas iš aguonų?",a:"Aguonų pienas",w:["Kvasas","Midus","Gira"]}
+]},
+{name:"Tradicijos", icon:"tree", q:[
+ {l:1,q:"Po kuo bučiuojamasi per Kalėdas?",a:"Amalu",w:["Eglės šaka","Žvake","Vainiku"]},
+ {l:1,q:"Kurią dieną Kalėdas švenčia dauguma šalių?",a:"Gruodžio 25 d.",w:["Gruodžio 24 d.","Sausio 6 d.","Gruodžio 1 d."]},
+ {l:2,q:"Kada minima Šv. Mikalojaus diena?",a:"Gruodžio 6 d.",w:["Gruodžio 25 d.","Gruodžio 13 d.","Gruodžio 31 d."]},
+ {l:2,q:"Kurioje šalyje Sinterklaasas atplaukia garlaiviu iš Ispanijos?",a:"Nyderlanduose",w:["Belgijoje","Austrijoje","Danijoje"]},
+ {l:3,q:"Ką Katalonijoje daro „Caga Tió“ rąstas?",a:"„Iškakoja“ dovanas",w:["Uždega Kalėdų ugnį","Sudeginamas vidurnaktį","Paslepia žvaigždę"]},
+ {l:3,q:"Kiek Kalėdų vaikinų (Yule Lads) aplanko Islandijos vaikus?",a:"13",w:["12","9","24"]}
+]},
+{name:"Istorija", icon:"glass", q:[
+ {l:1,q:"Kuriame mieste, pasak Biblijos, gimė Jėzus?",a:"Betliejuje",w:["Nazarete","Jeruzalėje","Jerichone"]},
+ {l:1,q:"Kuris šventasis įkvėpė Kalėdų senelio paveikslą?",a:"Šv. Mikalojus",w:["Šv. Petras","Šv. Jurgis","Šv. Pranciškus"]},
+ {l:2,q:"Kuri romėnų gruodžio šventė paveikė Kalėdų papročius?",a:"Saturnalijos",w:["Lupercalijos","Vestalijos","Floralijos"]},
+ {l:2,q:"Kuriais metais Pirmojo pasaulinio karo fronte įvyko garsiosios Kalėdų paliaubos?",a:"1914",w:["1916","1918","1912"]},
+ {l:3,q:"Kas buvo karūnuotas imperatoriumi per Kalėdas 800 m.?",a:"Karolis Didysis",w:["Julijus Cezaris","Napoleonas","Konstantinas"]},
+ {l:3,q:"Kieno vadovaujama puritonų valdžia Anglijoje uždraudė Kalėdų šventimą?",a:"Oliverio Kromvelio",w:["Karolio I","Henriko VIII","Viljamo Oranžiečio"]}
+]},
+{name:"Knygos", icon:"book", q:[
+ {l:1,q:"Kas parašė „Kalėdų giesmę“?",a:"Charles Dickens",w:["Jane Austen","Mark Twain","Lewis Carroll"]},
+ {l:1,q:"Kurioje knygoje visada žiema, bet niekada nebūna Kalėdų?",a:"Narnijos kronikos",w:["Hobitas","Piteris Penas","Matilda"]},
+ {l:2,q:"Kaip vadinasi mažojo Tymo tėvas?",a:"Bobas Kračitas",w:["Džekobas Marlis","Fezivigas","Ebenezeris"]},
+ {l:2,q:"Kas parašė „Kaip Grinčas pavogė Kalėdas“?",a:"Dr. Seuss",w:["Roald Dahl","A. A. Milne","Maurice Sendak"]},
+ {l:3,q:"Kas parašė novelę „Magų dovana“?",a:"O. Henry",w:["Edgar Allan Poe","Washington Irving","Louisa May Alcott"]},
+ {l:3,q:"Kam priskiriamas eilėraštis „Apsilankymas pas šv. Mikalojų“?",a:"Clement Clarke Moore",w:["H. C. Andersen","H. W. Longfellow","Rudyard Kipling"]}
+]}
+];
