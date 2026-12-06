@@ -98,8 +98,8 @@ button.win:hover{transform:translateY(-4px);box-shadow:0 0 0 3px var(--stone),0 
 .lv{margin-top:24px}.lv:first-child{margin-top:0}
 .lb{display:inline-block;background:var(--cream);color:var(--ink);padding:5px 24px 6px;border:2px solid var(--red);box-shadow:0 0 0 3px var(--cream);margin-bottom:18px}
 .lb h3{font-weight:600;font-size:21px;line-height:1.1}.lb p{font-size:15px;opacity:.75;line-height:1.1}
-.pair{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;max-width:400px;margin:0 auto}
-.d{position:relative;width:calc(50% - 10px);aspect-ratio:1/1;background:var(--wine);color:var(--cream);border:2px solid var(--red);box-shadow:inset 0 0 0 4px var(--wine),inset 0 0 0 5px var(--gold),0 0 0 3px var(--stone);display:grid;place-items:center;transition:transform .2s}
+.pair{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;max-width:520px;margin:0 auto}
+.d{position:relative;flex:1 1 130px;max-width:155px;aspect-ratio:1/1;background:var(--wine);color:var(--cream);border:2px solid var(--red);box-shadow:inset 0 0 0 4px var(--wine),inset 0 0 0 5px var(--gold),0 0 0 3px var(--stone);display:grid;place-items:center;transition:transform .2s}
 .d::before{content:"";position:absolute;top:-11px;left:-6px;right:-6px;height:11px;background:var(--snowc);border-radius:12px 12px 5px 5px}
 .d:hover{transform:scale(1.04)}
 .d span{font-family:Oswald,sans-serif;font-size:clamp(46px,14vw,68px);color:var(--gold);-webkit-text-stroke:1.5px var(--cream);paint-order:stroke}
@@ -143,6 +143,67 @@ button.win:hover{transform:translateY(-4px);box-shadow:0 0 0 3px var(--stone),0 
 </div></div>
 
 <script src="questions.js"></script>
+<script>
+if(typeof QUIZ==="undefined"){
+  window.QUIZ=[
+    {name:"Muzika",icon:"music",q:[
+      {l:1,q:"Pirmasis klausimas (lengvas)?",a:"Atsakymas 1",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:1,q:"Antrasis klausimas (lengvas)?",a:"Atsakymas 2",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:1,q:"Trečiasis klausimas (lengvas)?",a:"Atsakymas 3",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:2,q:"Pirmasis klausimas (vidutinis)?",a:"Atsakymas 4",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:2,q:"Antrasis klausimas (vidutinis)?",a:"Atsakymas 5",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:2,q:"Trečiasis klausimas (vidutinis)?",a:"Atsakymas 6",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:3,q:"Pirmasis klausimas (sunkus)?",a:"Atsakymas 7",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:3,q:"Antrasis klausimas (sunkus)?",a:"Atsakymas 8",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:3,q:"Trečiasis klausimas (sunkus)?",a:"Atsakymas 9",w:["Neteisingas A","Neteisingas B","Neteisingas C"]}
+    ]},
+    {name:"Kinas",icon:"film",q:[
+      {l:1,q:"Pirmasis klausimas (lengvas)?",a:"Atsakymas 1",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:1,q:"Antrasis klausimas (lengvas)?",a:"Atsakymas 2",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:1,q:"Trečiasis klausimas (lengvas)?",a:"Atsakymas 3",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:2,q:"Pirmasis klausimas (vidutinis)?",a:"Atsakymas 4",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:2,q:"Antrasis klausimas (vidutinis)?",a:"Atsakymas 5",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:2,q:"Trečiasis klausimas (vidutinis)?",a:"Atsakymas 6",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:3,q:"Pirmasis klausimas (sunkus)?",a:"Atsakymas 7",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:3,q:"Antrasis klausimas (sunkus)?",a:"Atsakymas 8",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:3,q:"Trečiasis klausimas (sunkus)?",a:"Atsakymas 9",w:["Neteisingas A","Neteisingas B","Neteisingas C"]}
+    ]},
+    {name:"Sportas",icon:"ball",q:[
+      {l:1,q:"Pirmasis klausimas (lengvas)?",a:"Atsakymas 1",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:1,q:"Antrasis klausimas (lengvas)?",a:"Atsakymas 2",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:1,q:"Trečiasis klausimas (lengvas)?",a:"Atsakymas 3",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:2,q:"Pirmasis klausimas (vidutinis)?",a:"Atsakymas 4",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:2,q:"Antrasis klausimas (vidutinis)?",a:"Atsakymas 5",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:2,q:"Trečiasis klausimas (vidutinis)?",a:"Atsakymas 6",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:3,q:"Pirmasis klausimas (sunkus)?",a:"Atsakymas 7",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:3,q:"Antrasis klausimas (sunkus)?",a:"Atsakymas 8",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:3,q:"Trečiasis klausimas (sunkus)?",a:"Atsakymas 9",w:["Neteisingas A","Neteisingas B","Neteisingas C"]}
+    ]},
+    {name:"Maistas",icon:"fork",q:[
+      {l:1,q:"Pirmasis klausimas (lengvas)?",a:"Atsakymas 1",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:1,q:"Antrasis klausimas (lengvas)?",a:"Atsakymas 2",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:1,q:"Trečiasis klausimas (lengvas)?",a:"Atsakymas 3",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:2,q:"Pirmasis klausimas (vidutinis)?",a:"Atsakymas 4",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:2,q:"Antrasis klausimas (vidutinis)?",a:"Atsakymas 5",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:2,q:"Trečiasis klausimas (vidutinis)?",a:"Atsakymas 6",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:3,q:"Pirmasis klausimas (sunkus)?",a:"Atsakymas 7",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:3,q:"Antrasis klausimas (sunkus)?",a:"Atsakymas 8",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:3,q:"Trečiasis klausimas (sunkus)?",a:"Atsakymas 9",w:["Neteisingas A","Neteisingas B","Neteisingas C"]}
+    ]},
+    {name:"Tradicijos",icon:"tree",q:[
+      {l:1,q:"Pirmasis klausimas (lengvas)?",a:"Atsakymas 1",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:1,q:"Antrasis klausimas (lengvas)?",a:"Atsakymas 2",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:1,q:"Trečiasis klausimas (lengvas)?",a:"Atsakymas 3",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:2,q:"Pirmasis klausimas (vidutinis)?",a:"Atsakymas 4",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:2,q:"Antrasis klausimas (vidutinis)?",a:"Atsakymas 5",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:2,q:"Trečiasis klausimas (vidutinis)?",a:"Atsakymas 6",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:3,q:"Pirmasis klausimas (sunkus)?",a:"Atsakymas 7",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:3,q:"Antrasis klausimas (sunkus)?",a:"Atsakymas 8",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+      {l:3,q:"Trečiasis klausimas (sunkus)?",a:"Atsakymas 9",w:["Neteisingas A","Neteisingas B","Neteisingas C"]}
+    ]}
+  ];
+}
+</script>
 <script>
 const IC={
 music:'<path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/>',
