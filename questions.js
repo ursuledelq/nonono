@@ -23,8 +23,8 @@ const QUIZ = [
  {l:3,q:"Kas dainuoja Džeko Skeletono dainas filme „Košmaras prieš Kalėdas“?",a:"Danny Elfman",w:["Chris Sarandon","Tim Burton","Henry Selick"]}
 ]},
 {name:"Futbolas", icon:"ball", q:[
- {l:1,q:"Kuriam klubui priklauso ši kalėdinė reklama?",img:"Chels.png",
-hintImg:"Chels2.png",a:"Chelsea",w:["Crystal palace","Chesterfield","Everton"]},
+ {l:1,q:"Kuriam klubui priklauso ši kalėdinė reklama?",img:"Chels.png", hintImg1:"chels3.png",
+hintImg2:"Chels2.png",a:"Chelsea",w:["Crystal palace","Chesterfield","Everton"]},
  {l:1,q:"Kieno ši kalėdinė eglutė?",img:"images/futbolas-2.jpg",a:"Lionel Messi",w:["Cristiano Ronaldo","Neymar","Kylian Mbappé"]},
  {l:1,q:"Kieno ši kalėdinė eglutė?",img:"images/futbolas-2.jpg",a:"Lionel Messi",w:["Cristiano Ronaldo","Neymar","Kylian Mbappé"]},
  {l:2,q:"Kuriam klubui priklauso ši kalėdinė reklama?",img:"images/futbolas-3.jpg",a:"Barcelona",w:["Real Madrid","Atlético Madrid","Sevilla"]},
