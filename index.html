@@ -116,6 +116,8 @@ button.win:hover{transform:translateY(-4px);box-shadow:0 0 0 3px var(--stone),0 
 .q-img,.hint-img{display:block;max-width:100%;max-height:min(46vh,340px);margin:0 auto 16px;border:2px solid var(--red);padding:4px;background:#fff7ec;object-fit:contain}
 .pic.ph{width:100%;padding:34px 10px;text-align:center;border-style:dashed;font-size:16px;opacity:.7;margin-bottom:16px}
 .hint-btn{display:block;margin:0 auto 16px;background:var(--wine);color:var(--cream);padding:9px 20px;font-size:19px;border:2px solid var(--gold)}
+.hint-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:16px}
+.hint-btns .hint-btn{margin:0}
 .o{display:flex;gap:12px;width:100%;text-align:left;padding:11px 13px;margin-bottom:9px;border:2px solid var(--red);background:#fff7ec;font-size:21px;line-height:1.2}
 .o i{font-family:Oswald,sans-serif;font-style:normal;color:var(--red);min-width:18px}
 .o.good{background:var(--green);color:#fff;border-color:var(--green)}
@@ -304,7 +306,38 @@ function show(ci,i){
     showImage(pic,q.img,"q-img");
   }
 
-  if(q.hintImg){
+  const isFootball=c.icon==="ball"||/futbol/i.test(c.name);
+  if(isFootball){
+    const h1=q.hintImg1||q.hintImg;
+    const h2=q.hintImg2;
+    if(h1||h2){
+      const btns=document.createElement("div");
+      btns.className="hint-btns";
+      const imgs=document.createElement("div");
+      if(h1){
+        const b1=document.createElement("button");
+        b1.className="hint-btn";
+        b1.textContent="1 užuomina";
+        b1.onclick=()=>{
+          showImage(imgs,h1,"hint-img");
+          b1.remove();
+        };
+        btns.appendChild(b1);
+      }
+      if(h2){
+        const b2=document.createElement("button");
+        b2.className="hint-btn";
+        b2.textContent="2 užuomina";
+        b2.onclick=()=>{
+          showImage(imgs,h2,"hint-img");
+          b2.remove();
+        };
+        btns.appendChild(b2);
+      }
+      hint.appendChild(btns);
+      hint.appendChild(imgs);
+    }
+  }else if(q.hintImg){
     const button=document.createElement("button");
     button.className="hint-btn";
     button.textContent="Rodyti užuominą";
