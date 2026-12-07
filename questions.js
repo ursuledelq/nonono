@@ -27,7 +27,7 @@ const QUIZ = [
 hintImg2:"Chels2.png",a:"Chelsea",w:["Crystal palace","Chesterfield","Everton"]},
  {l:1,q:"Kieno ši kalėdinė eglutė?",img:"images/futbolas-2.jpg",a:"Lionel Messi",w:["Cristiano Ronaldo","Neymar","Kylian Mbappé"]},
  {l:1,q:"Kieno ši kalėdinė eglutė?",img:"images/futbolas-2.jpg",a:"Lionel Messi",w:["Cristiano Ronaldo","Neymar","Kylian Mbappé"]},
- {l:2,q:"Kuriam klubui priklauso šis kalėdinis šūkis?",img:"beti.jpg", hintImg1:"basque1.jpg",
+ {l:2,q:"Kuriam klubui priklauso šis kalėdinis šūkis?",img:"beti.jpg", hintImg1:"https://i.pinimg.com/736x/8c/ce/4b/8cce4b18dcf36397771a3ba21ba3ffce.jpg",
 hintImg2:"nico.jpg",a:"Bilbao Athletic",w:["Atlético Madrid","AFC Bournemouth","Atlético Madrileño"]},
  {l:2,q:"Kuriam klubui priklauso šis kalėdinis šūkis?",img:"images/futbolas-4.jpg", hintImg1:"https://thumbs.dreamstime.com/b/man-acting-like-animal-growling-snarling-clawing-62556410.jpg?w=360", 
   hintImg2:"https://i.pinimg.com/736x/c2/cc/58/c2cc58610b2eca04f8401e83ea174ac9.jpg" ,a:"Hull City",w:["Manchester city","Coventry city","Brentford"]},
