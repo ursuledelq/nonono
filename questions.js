@@ -32,7 +32,7 @@ hintImg2:"nico.jpg",a:"Bilbao Athletic",w:["Atlético Madrid","AFC Bournemouth",
  {l:2,q:"Kuriam klubui priklauso šis kalėdinis šūkis?",img:"city.jpg", hintImg1:"https://thumbs.dreamstime.com/b/man-acting-like-animal-growling-snarling-clawing-62556410.jpg?w=360", 
   hintImg2:"https://i.pinimg.com/736x/c2/cc/58/c2cc58610b2eca04f8401e83ea174ac9.jpg" ,a:"Hull City",w:["Manchester City","Coventry City","Brentford"]},
  {l:2,q:"Kieno ši kalėdinė eglutė?",img:"images/futbolas-4.jpg",a:"Erling Haaland",w:["Harry Kane","Mohamed Salah","Bukayo Saka"]},
- {l:3,q:"Kuriam klubui priklauso ši kalėdinė reklama?",img:"niceone.jpg",hintImg:"Niceone2.png",a:"Liverpool",w:["Aston Villa","Brighton","Arsenal"]},
+ {l:3,q:"Kuriam klubui priklauso šis kalėdinis šūkis?",img:"niceone.jpg",hintImg1:"https://img.freepik.com/premium-photo/side-view-group-young-people-going-forward_252847-51383.jpg?w=1480" ,hintImg2:"Niceone2.png",a:"Liverpool",w:["Aston Villa","Brighton","Arsenal"]},
   {l:3,q:"Kuriam klubui priklauso ši kalėdinė reklama?",img:"images/futbolas-5.jpg",a:"Ajax",w:["PSV","Benfica","Celtic"]},
  {l:3,q:"Kieno ši kalėdinė eglutė?",img:"images/futbolas-6.jpg",a:"Jude Bellingham",w:["Phil Foden","Rodri","Declan Rice"]}
 ]},
