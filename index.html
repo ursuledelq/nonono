@@ -25,6 +25,7 @@ h1 .big{display:block;font-weight:500;text-transform:uppercase;letter-spacing:.0
 .star{color:var(--gold);font-size:30px;line-height:1;animation:tw 2.4s ease-in-out infinite;margin-bottom:22px}
 @keyframes tw{50%{opacity:.35;transform:scale(.85)}}
 @keyframes glow{50%{filter:brightness(1.14)}}
+@keyframes sway{50%{transform:rotate(3deg)}}
 @keyframes smoke{0%{transform:translate(0,0) scale(.5);opacity:.7}100%{transform:translate(14px,-46px) scale(1.4);opacity:0}}
 
 
@@ -126,6 +127,16 @@ button.win:hover{transform:translateY(-4px);box-shadow:0 0 0 3px var(--stone),0 
 .row{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
 .b{background:var(--wine);color:var(--cream);padding:9px 20px;font-size:19px;border:2px solid var(--gold)}
 .b.alt{background:transparent;color:var(--ink);border-color:var(--red)}
+/* didelio teksto režimas */
+body.xl .card{max-width:min(980px,96vw);padding:36px 34px}
+body.xl .card h2{font-size:clamp(34px,6vw,64px)}
+body.xl .tag{font-size:22px}
+body.xl .o{font-size:clamp(28px,4.6vw,48px);padding:16px 20px}
+body.xl .o i{min-width:34px}
+body.xl .ans{font-size:clamp(30px,5vw,52px)}
+body.xl .q-img,body.xl .hint-img{max-height:min(55vh,520px)}
+body.xl .b,body.xl .hint-btn{font-size:clamp(20px,3vw,28px);padding:12px 26px}
+#xl[aria-pressed="true"]{background:var(--ink);color:var(--cream)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -141,70 +152,86 @@ button.win:hover{transform:translateY(-4px);box-shadow:0 0 0 3px var(--stone),0 
 <div id="pic"></div>
 <div id="hint"></div>
 <div id="opts"></div>
-<div class="row"><button class="b" id="rev">Rodyti atsakymą</button><button class="b alt" id="cls">Uždaryti</button></div>
+<div class="row"><button class="b" id="rev">Rodyti atsakymą</button><button class="b alt" id="xl" onclick="toggleXL()" aria-pressed="false" aria-label="Didelis tekstas">Aa</button><button class="b alt" id="cls">Uždaryti</button></div>
 </div></div>
 
-<script src="questions.js"></script>
 <script>
-if(typeof QUIZ==="undefined"){
-  window.QUIZ=[
-    {name:"Muzika",icon:"music",q:[
-      {l:1,q:"Pirmasis klausimas (lengvas)?",a:"Atsakymas 1",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:1,q:"Antrasis klausimas (lengvas)?",a:"Atsakymas 2",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:1,q:"Trečiasis klausimas (lengvas)?",a:"Atsakymas 3",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:2,q:"Pirmasis klausimas (vidutinis)?",a:"Atsakymas 4",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:2,q:"Antrasis klausimas (vidutinis)?",a:"Atsakymas 5",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:2,q:"Trečiasis klausimas (vidutinis)?",a:"Atsakymas 6",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:3,q:"Pirmasis klausimas (sunkus)?",a:"Atsakymas 7",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:3,q:"Antrasis klausimas (sunkus)?",a:"Atsakymas 8",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:3,q:"Trečiasis klausimas (sunkus)?",a:"Atsakymas 9",w:["Neteisingas A","Neteisingas B","Neteisingas C"]}
-    ]},
-    {name:"Kinas",icon:"film",q:[
-      {l:1,q:"Pirmasis klausimas (lengvas)?",a:"Atsakymas 1",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:1,q:"Antrasis klausimas (lengvas)?",a:"Atsakymas 2",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:1,q:"Trečiasis klausimas (lengvas)?",a:"Atsakymas 3",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:2,q:"Pirmasis klausimas (vidutinis)?",a:"Atsakymas 4",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:2,q:"Antrasis klausimas (vidutinis)?",a:"Atsakymas 5",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:2,q:"Trečiasis klausimas (vidutinis)?",a:"Atsakymas 6",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:3,q:"Pirmasis klausimas (sunkus)?",a:"Atsakymas 7",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:3,q:"Antrasis klausimas (sunkus)?",a:"Atsakymas 8",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:3,q:"Trečiasis klausimas (sunkus)?",a:"Atsakymas 9",w:["Neteisingas A","Neteisingas B","Neteisingas C"]}
-    ]},
-    {name:"Sportas",icon:"ball",q:[
-      {l:1,q:"Pirmasis klausimas (lengvas)?",a:"Atsakymas 1",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:1,q:"Antrasis klausimas (lengvas)?",a:"Atsakymas 2",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:1,q:"Trečiasis klausimas (lengvas)?",a:"Atsakymas 3",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:2,q:"Pirmasis klausimas (vidutinis)?",a:"Atsakymas 4",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:2,q:"Antrasis klausimas (vidutinis)?",a:"Atsakymas 5",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:2,q:"Trečiasis klausimas (vidutinis)?",a:"Atsakymas 6",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:3,q:"Pirmasis klausimas (sunkus)?",a:"Atsakymas 7",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:3,q:"Antrasis klausimas (sunkus)?",a:"Atsakymas 8",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:3,q:"Trečiasis klausimas (sunkus)?",a:"Atsakymas 9",w:["Neteisingas A","Neteisingas B","Neteisingas C"]}
-    ]},
-    {name:"Maistas",icon:"fork",q:[
-      {l:1,q:"Pirmasis klausimas (lengvas)?",a:"Atsakymas 1",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:1,q:"Antrasis klausimas (lengvas)?",a:"Atsakymas 2",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:1,q:"Trečiasis klausimas (lengvas)?",a:"Atsakymas 3",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:2,q:"Pirmasis klausimas (vidutinis)?",a:"Atsakymas 4",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:2,q:"Antrasis klausimas (vidutinis)?",a:"Atsakymas 5",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:2,q:"Trečiasis klausimas (vidutinis)?",a:"Atsakymas 6",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:3,q:"Pirmasis klausimas (sunkus)?",a:"Atsakymas 7",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:3,q:"Antrasis klausimas (sunkus)?",a:"Atsakymas 8",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:3,q:"Trečiasis klausimas (sunkus)?",a:"Atsakymas 9",w:["Neteisingas A","Neteisingas B","Neteisingas C"]}
-    ]},
-    {name:"Tradicijos",icon:"tree",q:[
-      {l:1,q:"Pirmasis klausimas (lengvas)?",a:"Atsakymas 1",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:1,q:"Antrasis klausimas (lengvas)?",a:"Atsakymas 2",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:1,q:"Trečiasis klausimas (lengvas)?",a:"Atsakymas 3",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:2,q:"Pirmasis klausimas (vidutinis)?",a:"Atsakymas 4",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:2,q:"Antrasis klausimas (vidutinis)?",a:"Atsakymas 5",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:2,q:"Trečiasis klausimas (vidutinis)?",a:"Atsakymas 6",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:3,q:"Pirmasis klausimas (sunkus)?",a:"Atsakymas 7",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:3,q:"Antrasis klausimas (sunkus)?",a:"Atsakymas 8",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
-      {l:3,q:"Trečiasis klausimas (sunkus)?",a:"Atsakymas 9",w:["Neteisingas A","Neteisingas B","Neteisingas C"]}
-    ]}
-  ];
-}
+/* ============ KLAUSIMAI – redaguok čia ============
+   l: 1 lengvas, 2 vidutinis, 3 sunkus · q: klausimas · a: teisingas atsakymas
+   w: neteisingi variantai · img / hintImg1 / hintImg2: nuotraukos (nebūtina)
+   Kategorijų eilė: 1–6 viršutiniai langai, 7 durys, 8 ir 9 apatiniai langai. */
+const QUIZ=[
+{name:"Muzika",icon:"music",q:[
+ {l:1,q:"Kas dainuoja „All I Want for Christmas Is You“?",a:"Mariah Carey",w:["Céline Dion","Whitney Houston","Madonna"]},
+ {l:1,q:"Kas atliko „White Christmas“ – parduodamiausią singlą istorijoje?",a:"Bing Crosby",w:["Frank Sinatra","Elvis Presley","Dean Martin"]},
+ {l:2,q:"Kokia grupė 1984 m. įrašė „Do They Know It’s Christmas?“",a:"Band Aid",w:["Live Aid","USA for Africa","Wham!"]},
+ {l:2,q:"Kas sukūrė baletą „Spragtukas“?",a:"Čaikovskis",w:["Stravinskis","Prokofjevas","Šopenas"]},
+ {l:3,q:"Kurioje šalyje 1818 m. pirmą kartą nuskambėjo „Tyli naktis“?",a:"Austrijoje",w:["Vokietijoje","Šveicarijoje","Italijoje"]},
+ {l:3,q:"Kuriais metais Dubline įvyko Hendelio „Mesijo“ premjera?",a:"1742",w:["1751","1720","1765"]}]},
+{name:"Filmai",icon:"film",q:[
+ {l:1,q:"Kuriame filme berniukas gina namus nuo vagių per Kalėdas?",a:"Vienas namuose",w:["Elfas","Grinčas","Poliarinis ekspresas"]},
+ {l:1,q:"Kuris aktorius suvaidino Badį filme „Elfas“?",a:"Will Ferrell",w:["Jim Carrey","Adam Sandler","Steve Carell"]},
+ {l:2,q:"Kaip vadinasi Grinčo šuo?",a:"Maksas",w:["Reksas","Badis","Tobis"]},
+ {l:2,q:"Kokia yra pirmoji Kalėdų dovana filme „Poliarinis ekspresas“?",a:"Rogių varpelis",w:["Bilietas traukiniui","Sniego rutulys","Auksinis švilpukas"]},
+ {l:3,q:"Kuriame 1983 m. filme Ralfis svajoja apie oro šautuvą?",a:"Kalėdų istorija",w:["Kalėdų atostogos","Gremlinai","Skrudžas"]},
+ {l:3,q:"Kas dainuoja Džeko Skeletono dainas filme „Košmaras prieš Kalėdas“?",a:"Danny Elfman",w:["Chris Sarandon","Tim Burton","Henry Selick"]}]},
+{name:"Futbolas",icon:"ball",q:[
+ /* PAVYZDYS – pakeisk į savo nuotraukas ir atsakymus */
+ {l:1,q:"Kuriam klubui priklauso ši kalėdinė reklama?",img:"images/futbolas-1.jpg",hintImg1:"images/futbolas-1-uzuomina1.jpg",hintImg2:"images/futbolas-1-uzuomina2.jpg",a:"Liverpool",w:["Arsenal","Manchester United","Chelsea"]},
+ {l:1,q:"Kieno ši kalėdinė eglutė?",img:"images/futbolas-2.jpg",hintImg1:"images/futbolas-2-uzuomina1.jpg",hintImg2:"images/futbolas-2-uzuomina2.jpg",a:"Lionel Messi",w:["Cristiano Ronaldo","Neymar","Kylian Mbappé"]},
+ {l:2,q:"Kuriam klubui priklauso ši kalėdinė reklama?",img:"images/futbolas-3.jpg",hintImg1:"images/futbolas-3-uzuomina1.jpg",hintImg2:"images/futbolas-3-uzuomina2.jpg",a:"Barcelona",w:["Real Madrid","Atlético Madrid","Sevilla"]},
+ {l:2,q:"Kieno ši kalėdinė eglutė?",img:"images/futbolas-4.jpg",hintImg1:"images/futbolas-4-uzuomina1.jpg",hintImg2:"images/futbolas-4-uzuomina2.jpg",a:"Erling Haaland",w:["Harry Kane","Mohamed Salah","Bukayo Saka"]},
+ {l:3,q:"Kuriam klubui priklauso ši kalėdinė reklama?",img:"images/futbolas-5.jpg",hintImg1:"images/futbolas-5-uzuomina1.jpg",hintImg2:"images/futbolas-5-uzuomina2.jpg",a:"Ajax",w:["PSV","Benfica","Celtic"]},
+ {l:3,q:"Kieno ši kalėdinė eglutė?",img:"images/futbolas-6.jpg",hintImg1:"images/futbolas-6-uzuomina1.jpg",hintImg2:"images/futbolas-6-uzuomina2.jpg",a:"Jude Bellingham",w:["Phil Foden","Rodri","Declan Rice"]},
+ {l:1,q:"Kieno ši kalėdinė eglutė?",img:"images/futbolas-7.jpg",hintImg1:"images/futbolas-7-uzuomina1.jpg",hintImg2:"images/futbolas-7-uzuomina2.jpg",a:"Vinícius Júnior",w:["Rodrygo","Raphinha","Endrick"]},
+ {l:2,q:"Kuriam klubui priklauso ši kalėdinė reklama?",img:"images/futbolas-8.jpg",hintImg1:"images/futbolas-8-uzuomina1.jpg",hintImg2:"images/futbolas-8-uzuomina2.jpg",a:"Juventus",w:["AC Milan","Inter","Roma"]},
+ {l:3,q:"Kieno ši kalėdinė eglutė?",img:"images/futbolas-9.jpg",hintImg1:"images/futbolas-9-uzuomina1.jpg",hintImg2:"images/futbolas-9-uzuomina2.jpg",a:"Kevin De Bruyne",w:["Bruno Fernandes","Martin Ødegaard","Bernardo Silva"]}]},
+{name:"Virtuvė",icon:"fork",q:[
+ {l:1,q:"Koks itališkas saldus pyragas valgomas per Kalėdas?",a:"Panetonė",w:["Fokača","Čiabata","Grisinai"]},
+ {l:1,q:"Koks paukštis dažniausiai kepamas britų Kalėdų stalui?",a:"Kalakutas",w:["Fazanas","Antis","Putpelė"]},
+ {l:2,q:"Kiek patiekalų tradiciškai būna Kūčių stale?",a:"12",w:["7","9","14"]},
+ {l:2,q:"Kuri greito maisto grandinė yra Kalėdų tradicija Japonijoje?",a:"KFC",w:["McDonald’s","Burger King","Subway"]},
+ {l:3,q:"Koks portugalų žuvies patiekalas patiekiamas Kūčių vakarą?",a:"Bacalhau (sūdyta menkė)",w:["Sardinės ant grotelių","Jūros gėrybių ryžiai","Žuvienė"]},
+ {l:3,q:"Kaip vadinamas Kūčių gėrimas, daromas iš aguonų?",a:"Aguonų pienas",w:["Kvasas","Midus","Gira"]}]},
+{name:"Tradicijos",icon:"gift",q:[
+ {l:1,q:"Po kuo bučiuojamasi per Kalėdas?",a:"Amalu",w:["Eglės šaka","Žvake","Vainiku"]},
+ {l:1,q:"Kurią dieną Kalėdas švenčia dauguma šalių?",a:"Gruodžio 25 d.",w:["Gruodžio 24 d.","Sausio 6 d.","Gruodžio 1 d."]},
+ {l:2,q:"Kada minima Šv. Mikalojaus diena?",a:"Gruodžio 6 d.",w:["Gruodžio 25 d.","Gruodžio 13 d.","Gruodžio 31 d."]},
+ {l:2,q:"Kurioje šalyje Sinterklaasas atplaukia garlaiviu iš Ispanijos?",a:"Nyderlanduose",w:["Belgijoje","Austrijoje","Danijoje"]},
+ {l:3,q:"Ką Katalonijoje daro „Caga Tió“ rąstas?",a:"„Iškakoja“ dovanas",w:["Uždega Kalėdų ugnį","Sudeginamas vidurnaktį","Paslepia žvaigždę"]},
+ {l:3,q:"Kiek Kalėdų vaikinų (Yule Lads) aplanko Islandijos vaikus?",a:"13",w:["12","9","24"]}]},
+{name:"Istorija",icon:"glass",q:[
+ {l:1,q:"Kuriame mieste, pasak Biblijos, gimė Jėzus?",a:"Betliejuje",w:["Nazarete","Jeruzalėje","Jerichone"]},
+ {l:1,q:"Kuris šventasis įkvėpė Kalėdų senelio paveikslą?",a:"Šv. Mikalojus",w:["Šv. Petras","Šv. Jurgis","Šv. Pranciškus"]},
+ {l:2,q:"Kuri romėnų gruodžio šventė paveikė Kalėdų papročius?",a:"Saturnalijos",w:["Lupercalijos","Vestalijos","Floralijos"]},
+ {l:2,q:"Kuriais metais Pirmojo pasaulinio karo fronte įvyko garsiosios Kalėdų paliaubos?",a:"1914",w:["1916","1918","1912"]},
+ {l:3,q:"Kas buvo karūnuotas imperatoriumi per Kalėdas 800 m.?",a:"Karolis Didysis",w:["Julijus Cezaris","Napoleonas","Konstantinas"]},
+ {l:3,q:"Kieno vadovaujama puritonų valdžia Anglijoje uždraudė Kalėdų šventimą?",a:"Oliverio Kromvelio",w:["Karolio I","Henriko VIII","Viljamo Oranžiečio"]}]},
+{name:"Knygos",icon:"book",q:[
+ {l:1,q:"Kas parašė „Kalėdų giesmę“?",a:"Charles Dickens",w:["Jane Austen","Mark Twain","Lewis Carroll"]},
+ {l:1,q:"Kurioje knygoje visada žiema, bet niekada nebūna Kalėdų?",a:"Narnijos kronikos",w:["Hobitas","Piteris Penas","Matilda"]},
+ {l:2,q:"Kaip vadinasi mažojo Tymo tėvas?",a:"Bobas Kračitas",w:["Džekobas Marlis","Fezivigas","Ebenezeris"]},
+ {l:2,q:"Kas parašė „Kaip Grinčas pavogė Kalėdas“?",a:"Dr. Seuss",w:["Roald Dahl","A. A. Milne","Maurice Sendak"]},
+ {l:3,q:"Kas parašė novelę „Magų dovana“?",a:"O. Henry",w:["Edgar Allan Poe","Washington Irving","Louisa May Alcott"]},
+ {l:3,q:"Kam priskiriamas eilėraštis „Apsilankymas pas šv. Mikalojų“?",a:"Clement Clarke Moore",w:["H. C. Andersen","H. W. Longfellow","Rudyard Kipling"]}]},
+{name:"Statistika",icon:"chart",q:[
+ {l:1,q:"Kiek langelių turi klasikinis advento kalendorius?",a:"24",w:["12","25","31"]},
+ {l:1,q:"Kiek elnių (be Rudolfo) traukia Kalėdų senelio roges eilėraštyje „A Visit from St. Nicholas“?",a:"8",w:["6","9","12"]},
+ {l:2,q:"Kiek žvakių tradiciškai būna advento vainike?",a:"4",w:["3","5","7"]},
+ {l:2,q:"Kiek dovanų iš viso gauna tikrasis meilužis dainoje „The Twelve Days of Christmas“ (sudėjus visus posmus)?",a:"364",w:["78","144","12"]},
+ {l:3,q:"Kuriais metais išleista pirmoji komercinė kalėdinė atvirutė?",a:"1843",w:["1805","1875","1901"]},
+ {l:3,q:"Kuriais metais išleista daina „Jingle Bells“ (tuomet „One Horse Open Sleigh“)?",a:"1857",w:["1822","1889","1901"]}]},
+{name:"Eglutės",icon:"tree",q:[
+ {l:1,q:"Kuri šalis laikoma šiuolaikinės Kalėdų eglutės tradicijos gimtine?",a:"Vokietija",w:["Prancūzija","JAV","Švedija"]},
+ {l:1,q:"Kokį medį dažniausiai puošia per Kalėdas?",a:"Eglę",w:["Beržą","Ąžuolą","Klevą"]},
+ {l:2,q:"Kieno vyras išpopuliarino eglutę Didžiojoje Britanijoje?",a:"Princas Albertas",w:["Karalius Jurgis III","Princas Čarlzas","Dickensas"]},
+ {l:2,q:"Kur stovi garsiausia Kalėdų eglė Niujorke?",a:"Rokfelerio centre",w:["Times Square","Central Parke","Brukline"]},
+ {l:3,q:"Kuri šalis kasmet siunčia eglę Londono Trafalgaro aikštei kaip padėką už pagalbą karo metais?",a:"Norvegija",w:["Švedija","Danija","Suomija"]},
+ {l:3,q:"Kuriais metais pirmą kartą pastatyta Norvegijos dovanota eglė Trafalgaro aikštėje?",a:"1947",w:["1952","1939","1961"]},
+ {l:1,q:"Ką dažniausiai dedame ant eglutės viršūnės?",a:"Žvaigždę",w:["Kamuolį","Varpelį","Kaspiną"]},
+ {l:2,q:"Kuri šalis (Lauscha miestelis) laikoma stiklinių eglutės žaisliukų gimtine?",a:"Vokietija",w:["Čekija","Lenkija","Austrija"]},
+ {l:3,q:"Kuriais metais pirmą kartą ant Kalėdų eglės užsidegė elektrinės lemputės?",a:"1882",w:["1901","1860","1923"]}]}
+];
 </script>
 <script>
 const IC={
@@ -216,6 +243,8 @@ tree:'<path d="M12 3l5 6h-3l4 5h-4l4 5H6l4-5H6l4-5H7zM12 19v3"/>',
 glass:'<path d="M6 3h12M6 21h12M7 3c0 5 5 6 5 9s-5 4-5 9M17 3c0 5-5 6-5 9s5 4 5 9"/>',
 book:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 19V5M8 7h7"/>'};
 const svg=k=>`<svg viewBox="0 0 24 24" aria-hidden="true">${IC[k]||IC.tree}</svg>`;
+IC.chart='<path d="M4 20V4M4 20h16M8 16v-5M12 16V7M16 16v-8"/>';
+IC.gift='<rect x="4" y="9" width="16" height="11"/><path d="M3 6h18v3H3zM12 6v14M12 6C9 6 8 2 10.5 2 13 2 12 6 12 6s-1-4 1.5-4C16 2 15 6 12 6z"/>';
 const TREE=`<svg class="tr" viewBox="0 0 40 60" aria-hidden="true"><path d="M20 3l11 15H9zM20 15l14 19H6zM20 31l17 22H3z" fill="#2f7a46"/><rect x="17" y="52" width="6" height="8" fill="#6b3a1e"/><circle cx="20" cy="12" r="1.8" fill="#ffd96a"/><circle cx="14" cy="26" r="1.8" fill="#e0463a"/><circle cx="26" cy="24" r="1.8" fill="#ffd96a"/><circle cx="12" cy="44" r="1.8" fill="#ffd96a"/><circle cx="28" cy="42" r="1.8" fill="#e0463a"/><circle cx="20" cy="38" r="1.8" fill="#fff"/></svg>`;
 const WR=`<svg viewBox="0 0 60 68" aria-hidden="true"><circle cx="30" cy="28" r="19" fill="none" stroke="#2f5d3a" stroke-width="9"/><circle cx="18" cy="20" r="2.2" fill="#b32a1e"/><circle cx="42" cy="36" r="2.2" fill="#b32a1e"/><circle cx="43" cy="20" r="2.2" fill="#c9a24a"/><circle cx="16" cy="38" r="2.2" fill="#c9a24a"/><path d="M30 47l-10-6v12zM30 47l10-6v12z" fill="#b32a1e"/><path d="M27 50l-5 15M33 50l5 15" stroke="#b32a1e" stroke-width="4" stroke-linecap="round"/><circle cx="30" cy="47" r="3.2" fill="#8d1d14"/></svg>`;
 const GARLAND=`<svg class="gar-sw" viewBox="0 0 600 70" aria-hidden="true"><path d="M0 18Q75 56 150 18Q225 56 300 18Q375 56 450 18Q525 56 600 18" fill="none" stroke="#2f5d3a" stroke-width="12" stroke-linecap="round"/><path d="M0 18Q75 56 150 18Q225 56 300 18Q375 56 450 18Q525 56 600 18" fill="none" stroke="#f8efd8" stroke-width="2.5" stroke-dasharray=".1 11" stroke-linecap="round"/><use href="#bow" x="-14" y="6" width="40" height="44"/><use href="#bow" x="130" y="6" width="40" height="44"/><use href="#bow" x="280" y="6" width="40" height="44"/><use href="#bow" x="430" y="6" width="40" height="44"/><use href="#bow" x="574" y="6" width="40" height="44"/></svg>`;
@@ -236,9 +265,11 @@ const dormer=t=>`<div class="win" style="--cu:${["#e08a2c","#e9c27a","#b32a1e"][
 const gwin=`<div class="win" style="--cu:#e08a2c"><i class="gar"></i><span class="glass ch"><span class="cu l"></span><span class="cu r"></span><span class="wr">${WR}</span></span><span class="sill"></span></div>`;
 
 function home(){
-  const last=QUIZ.length-1,others=QUIZ.slice(0,last),h=Math.ceil(others.length/2);
+  const n=QUIZ.length,top=n>=9?6:n-1;
+  const others=QUIZ.slice(0,top),h=Math.ceil(others.length/2);
   const row=(arr,off)=>`<div class="wall">${arr.map((c,k)=>win(c,k+off)).join("")}</div>`;
-  const dc=QUIZ[last];
+  const dc=QUIZ[top];
+  const gw=i=>QUIZ[i]?win(QUIZ[i],i).replace('<span class="glass"','<i class="gar"></i><span class="glass"'):gwin;
   $("app").innerHTML=`<h1><span class="cap">Kalėdinė</span><span class="big">Viktorina</span></h1><div class="star">✦</div>
   <div class="house">
     <div class="chim"><i class="sm"></i><i class="sm"></i><i class="sm"></i></div>
@@ -248,10 +279,10 @@ function home(){
     ${GARLAND}
     ${row(others.slice(h),h)}
     <div class="ledge"></div>
-    <div class="wall gf">${gwin}
+    <div class="wall gf">${gw(top+1)}
       <div class="doorw"><svg class="bow"><use href="#bow"/></svg>
-        <button class="door${isDone(dc)}" onclick="cat(${last})" aria-label="${dc.name}"><span class="num">${last+1}</span><span class="pl">${svg(dc.icon)}<b>${dc.name}</b></span></button></div>
-      ${gwin}</div>
+        <button class="door${isDone(dc)}" onclick="cat(${top})" aria-label="${dc.name}"><span class="num">${top+1}</span><span class="pl">${svg(dc.icon)}<b>${dc.name}</b></span></button></div>
+      ${gw(top+2)}</div>
     <div class="steps"></div>
   </div>
   <div class="snow">${TREE.replace('class="tr"','class="tr2"')}<button class="link" onclick="reset()">Pradėti iš naujo</button></div>`;
@@ -364,10 +395,11 @@ function show(ci,i){
 }
 function close(){$("ov").classList.remove("on");cat(window.CUR)}
 addEventListener("keydown",e=>{if(e.key=="Escape"&&$("ov").classList.contains("on"))close()});
+function toggleXL(){const on=document.body.classList.toggle("xl");$("xl").setAttribute("aria-pressed",on);try{localStorage.setItem("kaledine-xl",on?"1":"0")}catch(e){}}
+try{if(localStorage.getItem("kaledine-xl")=="1"){document.body.classList.add("xl");$("xl").setAttribute("aria-pressed","true")}}catch(e){}
 function reset(){if(confirm("Pradėti iš naujo? Visi langeliai vėl bus uždaryti.")){S={d:{}};save();home()}}
 
-if(typeof QUIZ==="undefined")$("app").textContent="Nerastas failas questions.js – jis turi būti tame pačiame aplanke.";
-else home();
+home();
 
 (function(){
   const c=$("snow"),x=c.getContext("2d");let W,H;const F=[];
