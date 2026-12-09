@@ -2,20 +2,16 @@
 const QUIZ = [
 {name:"Muzika", icon:"music", q:[
  {l:1,q:"Kas dainuoja „All I Want for Christmas Is You“?",a:"Mariah Carey",w:["Céline Dion","Whitney Houston","Madonna"]},
- {l:1,q:"Kas dainuoja „All I Want for Christmas Is You“?",a:"Mariah Carey",w:["Céline Dion","Whitney Houston","Madonna"]},
- {l:2,q:"Kokia grupė 1984 m. įrašė „Do They Know It’s Christmas?“",a:"Band Aid",w:["Live Aid","USA for Africa","Wham!"]},
+ {l:3,q:"Kokia grupė 1984 m. įrašė „Do They Know It’s Christmas?“",a:"Band Aid",w:["Live Aid","USA for Africa","Wham!"]},
  {l:2,q:"Kuri šalis kalėdinės muzikos „Spotify“ klausosi daugiausia, palyginti su visa savo klausoma muzika?",a:"Filipinai",w:["Bangladešas","Peru","Belgija"]},
- {l:3,q:"Kurioje šalyje 1818 m. pirmą kartą nuskambėjo „Tyli naktis“?",a:"Austrijoje",w:["Vokietijoje","Šveicarijoje","Italijoje"]},
+ {l:2,q:"Kurioje šalyje 1818 m. pirmą kartą nuskambėjo „Tyli naktis“?",a:"Austrijoje",w:["Vokietijoje","Šveicarijoje","Italijoje"]},
  {l:3,q:"Kiek kartų daina „All I want for Christmas Is You?“ atsidūrė Billboard top 100?",a:"78",w:["100","62","147"]},
 ]},
 {name:"Filmai", icon:"film", q:[
- {l:1,q:"Kuriame filme berniukas gina namus nuo vagių per Kalėdas?",a:"Vienas namuose",w:["Elfas","Grinčas","Poliarinis ekspresas"]},
+ {l:1,q:"Kuris Kalėdinis filmas yra žiūrimiausias Anglijoje?",a:"Vienas namuose",w:["Elfas","Grinčas","Poliarinis ekspresas"]},
  {l:1,q:"Kuris aktorius suvaidino Badį filme „Elfas“?",a:"Will Ferrell",w:["Jim Carrey","Adam Sandler","Steve Carell"]},
- {l:1,q:"Kuris aktorius suvaidino Badį filme „Elfas“?",a:"Will Ferrell",w:["Jim Carrey","Adam Sandler","Steve Carell"]},
- {l:2,q:"Kaip vadinasi Grinčo šuo?",a:"Maksas",w:["Reksas","Badis","Tobis"]},
  {l:2,q:"Kaip vadinasi Grinčo šuo?",a:"Maksas",w:["Reksas","Badis","Tobis"]},
  {l:2,q:"Kokia yra pirmoji Kalėdų dovana filme „Poliarinis ekspresas“?",a:"Rogių varpelis",w:["Bilietas traukiniui","Sniego rutulys","Auksinis švilpukas"]},
- {l:3,q:"Kuriame 1983 m. filme Ralfis svajoja apie oro šautuvą?",a:"Kalėdų istorija",w:["Kalėdų atostogos","Gremlinai","Skrudžas"]},
  {l:3,q:"Kuriame 1983 m. filme Ralfis svajoja apie oro šautuvą?",a:"Kalėdų istorija",w:["Kalėdų atostogos","Gremlinai","Skrudžas"]},
  {l:3,q:"Kas dainuoja Džeko Skeletono dainas filme „Košmaras prieš Kalėdas“?",a:"Danny Elfman",w:["Chris Sarandon","Tim Burton","Henry Selick"]}
 ]},
