@@ -26,7 +26,7 @@ const QUIZ = [
  {l:1,q:"Kuriam klubui priklauso ši kalėdinė reklama?",img:"Chels.png", hintImg1:"chels3.png",
 hintImg2:"Chels2.png",a:"Chelsea",w:["Crystal palace","Chesterfield","Everton"]},
  {l:1,q:"Kuriam klubui priklauso šis kalėdinis šūkis?",img:"blues1.jpeg", hintImg1:"https://i.pinimg.com/736x/f6/03/85/f6038592b14d668f2016e1caeacfbe5a.jpg", hintImg2:"https://www.telegraph.co.uk/content/dam/football/2024/07/09/TELEMMGLPICT000383985651_17205448699290_trans_NvBQzQNjv4Bqaz9MAaTI7zCqHHyaOkoKeCO68Qh-i7ALQQvJchpr7LQ.jpeg?imwidth=680",a:"Everton",w:["Crystal Palace","Liverpool","Nottingham Forest"]},
- {l:1,q:"Kieno ši kalėdinė eglutė?",img:"images/futbolas-2.jpg",a:"Lionel Messi",w:["Cristiano Ronaldo","Neymar","Kylian Mbappé"]},
+ {l:1,q:"Kuriam klubui priklauso šis kalėdinis šūkis?",img:"milan.jpeg", hintImg1:"https://tse3.mm.bing.net/th/id/OIP.wt-DrUMtUdkRLb8J9GVIgwHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3", hintImg2:"https://media.diariopopular.com.ar/p/f2a56ec9ae72d38ef4e7cd4045c6d345/adjuntos/143/imagenes/008/267/0008267262/1140x0/smart/lautaro_3.jpg",a:"Inter Milan",w:["AC Milan","Como","Atalanta BC"]},
  {l:2,q:"Kuriam klubui priklauso šis kalėdinis šūkis?",img:"beti.jpg", hintImg1:"https://i.pinimg.com/736x/8c/ce/4b/8cce4b18dcf36397771a3ba21ba3ffce.jpg",
 hintImg2:"nico.jpg",a:"Bilbao Athletic",w:["Atlético Madrid","AFC Bournemouth","Atlético Madrileño"]},
  {l:2,q:"Kuriam klubui priklauso šis kalėdinis šūkis?",img:"city.jpg", hintImg1:"https://thumbs.dreamstime.com/b/man-acting-like-animal-growling-snarling-clawing-62556410.jpg?w=360", 
@@ -34,7 +34,7 @@ hintImg2:"nico.jpg",a:"Bilbao Athletic",w:["Atlético Madrid","AFC Bournemouth",
  {l:2,q:"Kuriam klubui priklauso šis kalėdinis šūkis?",img:"united.jpeg", hintImg1:"https://cdn.pixabay.com/photo/2017/10/24/18/17/rose-2885586_1280.jpg", hintImg2:"https://dailypost.ng/dp-img/1200x720/cms-api/media/file/Bruno%20Fernandes.jpg.jpg",a:"Manchester United",w:["Newcastle United","Leeds United","West Ham United"]},
  {l:3,q:"Kuriam klubui priklauso šis kalėdinis šūkis?",img:"niceone.jpg",hintImg1:"https://img.freepik.com/premium-photo/side-view-group-young-people-going-forward_252847-51383.jpg?w=1480" ,hintImg2:"Niceone2.png",a:"Liverpool",w:["Aston Villa","Brighton","Arsenal"]},
   {l:3,q:"Kuriam klubui priklauso šis kalėdinis šūkis?",img:"blancos1.jpeg", hintImg1:"https://i.scdn.co/image/ab6761610000e5eb47e91bd1a77228925e30b156", hintImg2:"https://i.pinimg.com/1200x/00/9e/f9/009ef909ac7955365f6e20ca75a54ab8.jpg",a:"Real Madrid",w:["Barcelona","Real Betis","Sevilla"]},
- {l:3,q:"Kuriam klubui priklauso šis kalėdinis šūkis?",img:"images/futbolas-6.jpg",a:"Jude Bellingham",w:["Phil Foden","Rodri","Declan Rice"]}
+ {l:3,q:"Kuriam klubui priklauso šis kalėdinis šūkis?",img:"twas.jpeg",a:"Arsenal",w:["AFC Bournemouth","Nottingham Forest","Fulham"]}
 ]},
 {name:"Virtuvė", icon:"fork", q:[
  {l:1,q:"Koks itališkas saldus pyragas valgomas per Kalėdas?",a:"Panetonė",w:["Fokača","Čiabata","Grisinai"]},
