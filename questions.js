@@ -73,8 +73,7 @@ hintImg2:"nico.jpg",a:"Bilbao Athletic",w:["Atlético Madrid","AFC Bournemouth",
  {l:2,q:"Kuri Jungtinės Amerikos valstija užaugina daugiausia Kalėdinių eglučių?",a:"Oregonas",w:["Ilinojus","Aliaska","Šiaurės Karolina"]},
  {l:2,q:"Kiek vidutiniškai žmonių susirenka prie vaišių stalo Jungtinėje Karalystėje",a:"7",w:["5","9","4"]},
  {l:2,q:"Kurioje Jungtinės Amerikos valstijoje šeimos daugiausiai išleidžia pinigų Kalėdinėms dovanoms",a:"Merilendas",w:["Oklahoma","Niu Jorkas","Mišiganas"]},
- {l:3,q:"Keliais procentais daugiau Starbuksas parduoda kavos Kalėdiniu laikotarpiu?",a:"20%",w:["5%","35%","10%"]},
- {l:3,q:"KLAUSIMAS 6",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]}
+ {l:3,q:"Keliais procentais daugiau Starbuksas parduoda kavos Kalėdiniu laikotarpiu?",a:"20%",w:["5%","35%","10%"]}
 ]},
 {name:"Eglutės", icon:"tree", q:[
  {l:1,q:"KLAUSIMAS 1",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
