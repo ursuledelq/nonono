@@ -155,12 +155,10 @@ body.xl .b,body.xl .hint-btn{font-size:clamp(20px,3vw,28px);padding:12px 26px}
 <div class="row"><button class="b" id="rev">Rodyti atsakymą</button><button class="b alt" id="xl" onclick="toggleXL()" aria-pressed="false" aria-label="Didelis tekstas">Aa</button><button class="b alt" id="cls">Uždaryti</button></div>
 </div></div>
 
+<script src="questions.js"></script>
 <script>
-/* ============ KLAUSIMAI – redaguok čia ============
-   l: 1 lengvas, 2 vidutinis, 3 sunkus · q: klausimas · a: teisingas atsakymas
-   w: neteisingi variantai · img / hintImg1 / hintImg2: nuotraukos (nebūtina)
-   Kategorijų eilė: 1–6 viršutiniai langai, 7 durys, 8 ir 9 apatiniai langai. */
-const QUIZ=[
+/* Atsarginė versija: naudojama tik jei nerastas questions.js */
+if(typeof QUIZ==="undefined"){window.QUIZ=[
 {name:"Muzika",icon:"music",q:[
  {l:1,q:"Kas dainuoja „All I Want for Christmas Is You“?",a:"Mariah Carey",w:["Céline Dion","Whitney Houston","Madonna"]},
  {l:1,q:"Kas atliko „White Christmas“ – parduodamiausią singlą istorijoje?",a:"Bing Crosby",w:["Frank Sinatra","Elvis Presley","Dean Martin"]},
@@ -231,7 +229,7 @@ const QUIZ=[
  {l:1,q:"Ką dažniausiai dedame ant eglutės viršūnės?",a:"Žvaigždę",w:["Kamuolį","Varpelį","Kaspiną"]},
  {l:2,q:"Kuri šalis (Lauscha miestelis) laikoma stiklinių eglutės žaisliukų gimtine?",a:"Vokietija",w:["Čekija","Lenkija","Austrija"]},
  {l:3,q:"Kuriais metais pirmą kartą ant Kalėdų eglės užsidegė elektrinės lemputės?",a:"1882",w:["1901","1860","1923"]}]}
-];
+];}
 </script>
 <script>
 const IC={
