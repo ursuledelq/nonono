@@ -6,8 +6,7 @@ const QUIZ = [
  {l:2,q:"Kokia grupė 1984 m. įrašė „Do They Know It’s Christmas?“",a:"Band Aid",w:["Live Aid","USA for Africa","Wham!"]},
  {l:2,q:"Kuri šalis kalėdinės muzikos „Spotify“ klausosi daugiausia, palyginti su visa savo klausoma muzika?",a:"Filipinai",w:["Bangladešas","Peru","Belgija"]},
  {l:3,q:"Kurioje šalyje 1818 m. pirmą kartą nuskambėjo „Tyli naktis“?",a:"Austrijoje",w:["Vokietijoje","Šveicarijoje","Italijoje"]},
- {l:3,q:"Kurioje šalyje 1818 m. pirmą kartą nuskambėjo „Tyli naktis“?",a:"Austrijoje",w:["Vokietijoje","Šveicarijoje","Italijoje"]},
- {l:3,q:"Kuriais metais Dubline įvyko Hendelio „Mesijo“ premjera?",a:"1742",w:["1751","1720","1765"]}
+ {l:3,q:"Kiek kartų daina „All I want for Christmas Is You?“ atsidūrė Billboard top 100?",a:"78",w:["100","62","147"]},
 ]},
 {name:"Filmai", icon:"film", q:[
  {l:1,q:"Kuriame filme berniukas gina namus nuo vagių per Kalėdas?",a:"Vienas namuose",w:["Elfas","Grinčas","Poliarinis ekspresas"]},
@@ -70,11 +69,12 @@ hintImg2:"nico.jpg",a:"Bilbao Athletic",w:["Atlético Madrid","AFC Bournemouth",
  {l:3,q:"-",a:"Clement Clarke Moore",w:["H. C. Andersen","H. W. Longfellow","Rudyard Kipling"]}
 ]},
 {name:"Statistika", icon:"chart", q:[
- {l:1,q:"KLAUSIMAS 1",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
- {l:1,q:"KLAUSIMAS 2",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+ {l:1,q:"Kuri šalis daugiausiai eksportuoja Kalėdinių eglučių?",a:"Danija",w:["Norvegija","JAV","Kinija"]},
+ {l:1,q:"Ką Amerikiečiai dažniausiai vienas kitam dovanoja?",a:"Drabužius",w:["Dovanų kuponus","Žvejybos įrangą","Knygas"]},
  {l:2,q:"Kuri Jungtinės Amerikos valstija užaugina daugiausia Kalėdinių eglučių?",a:"Oregonas",w:["Ilinojus","Aliaska","Šiaurės Karolina"]},
  {l:2,q:"Kiek vidutiniškai žmonių susirenka prie vaišių stalo Jungtinėje Karalystėje",a:"7",w:["5","9","4"]},
- {l:3,q:"KLAUSIMAS 5",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+ {l:2,q:"Kurioje Jungtinės Amerikos valstijoje šeimos daugiausiai išleidžia pinigų Kalėdinėms dovanoms",a:"Merilendas",w:["Oklahoma","Niu Jorkas","Mišiganas"]},
+ {l:3,q:"Keliais procentais daugiau Starbuksas parduoda kavos Kalėdiniu laikotarpiu?",a:"20%",w:["5%","35%","10%"]},
  {l:3,q:"KLAUSIMAS 6",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]}
 ]},
 {name:"Eglutės", icon:"tree", q:[
