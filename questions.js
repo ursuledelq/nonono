@@ -3,10 +3,8 @@ const QUIZ = [
 {name:"Muzika", icon:"music", q:[
  {l:1,q:"Kas dainuoja „All I Want for Christmas Is You“?",a:"Mariah Carey",w:["Céline Dion","Whitney Houston","Madonna"]},
  {l:1,q:"Kas dainuoja „All I Want for Christmas Is You“?",a:"Mariah Carey",w:["Céline Dion","Whitney Houston","Madonna"]},
- {l:1,q:"Kas atliko „White Christmas“ – parduodamiausią singlą istorijoje?",a:"Bing Crosby",w:["Frank Sinatra","Elvis Presley","Dean Martin"]},
  {l:2,q:"Kokia grupė 1984 m. įrašė „Do They Know It’s Christmas?“",a:"Band Aid",w:["Live Aid","USA for Africa","Wham!"]},
- {l:2,q:"Kokia grupė 1984 m. įrašė „Do They Know It’s Christmas?“",a:"Band Aid",w:["Live Aid","USA for Africa","Wham!"]},
- {l:2,q:"Kas sukūrė baletą „Spragtukas“?",a:"Čaikovskis",w:["Stravinskis","Prokofjevas","Šopenas"]},
+ {l:2,q:"Kuri šalis kalėdinės muzikos „Spotify“ klausosi daugiausia, palyginti su visa savo klausoma muzika?",a:"Filipinai",w:["Bangladešas","Peru","Belgija"]},
  {l:3,q:"Kurioje šalyje 1818 m. pirmą kartą nuskambėjo „Tyli naktis“?",a:"Austrijoje",w:["Vokietijoje","Šveicarijoje","Italijoje"]},
  {l:3,q:"Kurioje šalyje 1818 m. pirmą kartą nuskambėjo „Tyli naktis“?",a:"Austrijoje",w:["Vokietijoje","Šveicarijoje","Italijoje"]},
  {l:3,q:"Kuriais metais Dubline įvyko Hendelio „Mesijo“ premjera?",a:"1742",w:["1751","1720","1765"]}
@@ -74,7 +72,7 @@ hintImg2:"nico.jpg",a:"Bilbao Athletic",w:["Atlético Madrid","AFC Bournemouth",
 {name:"Statistika", icon:"chart", q:[
  {l:1,q:"KLAUSIMAS 1",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
  {l:1,q:"KLAUSIMAS 2",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
- {l:2,q:"KLAUSIMAS 3",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+ {l:2,q:"Kuri Jungtinės Amerikos valstija užaugina daugiausia Kalėdinių eglučių?",a:"Oregonas",w:["Ilinojus","Aliaska","Šiaurės Karolina"]},
  {l:2,q:"KLAUSIMAS 4",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
  {l:3,q:"KLAUSIMAS 5",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
  {l:3,q:"KLAUSIMAS 6",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]}
