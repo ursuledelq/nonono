@@ -34,7 +34,7 @@ hintImg2:"nico.jpg",a:"Bilbao Athletic",w:["Atlético Madrid","AFC Bournemouth",
  {l:2,q:"Kuriam klubui priklauso šis kalėdinis šūkis?",img:"united.jpeg", hintImg1:"https://cdn.pixabay.com/photo/2017/10/24/18/17/rose-2885586_1280.jpg", hintImg2:"https://dailypost.ng/dp-img/1200x720/cms-api/media/file/Bruno%20Fernandes.jpg.jpg",a:"Manchester United",w:["Newcastle United","Leeds United","West Ham United"]},
  {l:3,q:"Kuriam klubui priklauso šis kalėdinis šūkis?",img:"niceone.jpg",hintImg1:"https://img.freepik.com/premium-photo/side-view-group-young-people-going-forward_252847-51383.jpg?w=1480" ,hintImg2:"https://www.upworthy.com/wp-content/uploads/sites/2/2026/12/beatles-1964-george-paul-john.jpg",a:"Liverpool",w:["Aston Villa","Brighton","Arsenal"]},
   {l:3,q:"Kuriam klubui priklauso šis kalėdinis šūkis?",img:"blancos1.jpeg", hintImg1:"https://i.scdn.co/image/ab6761610000e5eb47e91bd1a77228925e30b156", hintImg2:"https://i.pinimg.com/1200x/00/9e/f9/009ef909ac7955365f6e20ca75a54ab8.jpg",a:"Real Madrid",w:["Barcelona","Real Betis","Sevilla"]},
- {l:3,q:"Kuriam klubui priklauso šis kalėdinis šūkis?",img:"twas.jpeg",a:"Arsenal",w:["AFC Bournemouth","Nottingham Forest","Fulham"]}
+ {l:3,q:"Kuriam klubui priklauso šis kalėdinis šūkis?",img:"twas.jpeg", hintImg1:"https://2.bp.blogspot.com/_c-6rLAbrlvU/TAwR-EwPX-I/AAAAAAAABDs/46LNp9iUzAE/s1600/IMG_5723.JPG",hintImg2:"https://tse2.mm.bing.net/th/id/OIP.Q2FBp5sHauMEADDzfBrqygHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",a:"Arsenal",w:["AFC Bournemouth","Nottingham Forest","Fulham"]}
 ]},
 {name:"Virtuvė", icon:"fork", q:[
  {l:1,q:"Koks itališkas saldus pyragas valgomas per Kalėdas?",a:"Panetonė",w:["Fokača","Čiabata","Grisinai"]},
