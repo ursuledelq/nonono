@@ -66,10 +66,10 @@ hintImg2:"nico.jpg",a:"Bilbao Athletic",w:["Atlético Madrid","AFC Bournemouth",
 {name:"Knygos", icon:"book", q:[
  {l:1,q:"Kas parašė „Kalėdų giesmę“?",a:"Charles Dickens",w:["Jane Austen","Mark Twain","Lewis Carroll"]},
  {l:1,q:"Kurioje knygoje visada žiema, bet niekada nebūna Kalėdų?",a:"Narnijos kronikos",w:["Hobitas","Piteris Penas","Matilda"]},
- {l:2,q:"Kaip vadinasi mažojo Tymo tėvas?",a:"Bobas Kračitas",w:["Džekobas Marlis","Fezivigas","Ebenezeris"]},
+ {l:2,q:"-",a:"Bobas Kračitas",w:["Džekobas Marlis","Fezivigas","Ebenezeris"]},
  {l:2,q:"Kas parašė „Kaip Grinčas pavogė Kalėdas“?",a:"Dr. Seuss",w:["Roald Dahl","A. A. Milne","Maurice Sendak"]},
- {l:3,q:"Kas parašė novelę „Magų dovana“?",a:"O. Henry",w:["Edgar Allan Poe","Washington Irving","Louisa May Alcott"]},
- {l:3,q:"Kam priskiriamas eilėraštis „Apsilankymas pas šv. Mikalojų“?",a:"Clement Clarke Moore",w:["H. C. Andersen","H. W. Longfellow","Rudyard Kipling"]}
+ {l:3,q:"Kuri knyga prasideda žodžiais: „Kalėdos nėra Kalėdos be dovanų“?",a:"Mažosios Moterys",w:["Narnijos kronikos","Pepė Ilgakojinė","Troliai Mumiai"]},
+ {l:3,q:"-",a:"Clement Clarke Moore",w:["H. C. Andersen","H. W. Longfellow","Rudyard Kipling"]}
 ]},
 {name:"Statistika", icon:"chart", q:[
  {l:1,q:"KLAUSIMAS 1",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
