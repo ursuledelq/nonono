@@ -73,7 +73,7 @@ hintImg2:"nico.jpg",a:"Bilbao Athletic",w:["Atlético Madrid","AFC Bournemouth",
  {l:1,q:"KLAUSIMAS 1",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
  {l:1,q:"KLAUSIMAS 2",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
  {l:2,q:"Kuri Jungtinės Amerikos valstija užaugina daugiausia Kalėdinių eglučių?",a:"Oregonas",w:["Ilinojus","Aliaska","Šiaurės Karolina"]},
- {l:2,q:"KLAUSIMAS 4",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+ {l:2,q:"Kiek vidutiniškai žmonių susirenka prie vaišių stalo Jungtinėje Karalystėje",a:"7",w:["5","9","4"]},
  {l:3,q:"KLAUSIMAS 5",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
  {l:3,q:"KLAUSIMAS 6",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]}
 ]},
