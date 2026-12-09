@@ -56,12 +56,12 @@ hintImg2:"nico.jpg",a:"Bilbao Athletic",w:["Atlético Madrid","AFC Bournemouth",
  {l:3,q:"Kiek Kalėdų vaikinų (Yule Lads) aplanko Islandijos vaikus?",a:"13",w:["12","9","24"]}
 ]},
 {name:"Istorija", icon:"glass", q:[
- {l:1,q:"Kuriame mieste, pasak Biblijos, gimė Jėzus?",a:"Betliejuje",w:["Nazarete","Jeruzalėje","Jerichone"]},
- {l:1,q:"Kuris šventasis įkvėpė Kalėdų senelio paveikslą?",a:"Šv. Mikalojus",w:["Šv. Petras","Šv. Jurgis","Šv. Pranciškus"]},
+ {l:1,q:"Kas buvo pirmieji Kalėdų Eglutės ornamentai?",a:"Vaisiai",w:["Daržovės","Šiaudiniai žaisliukai","Riešutus"]},
+ {l:1,q:"Iš kurio šventojo yra kildinamas Kalėdų Senelis?",a:"Šv. Mikalojus",w:["Šv. Petras","Šv. Jurgis","Šv. Pranciškus"]},
  {l:2,q:"Kuri romėnų gruodžio šventė paveikė Kalėdų papročius?",a:"Saturnalijos",w:["Lupercalijos","Vestalijos","Floralijos"]},
- {l:2,q:"Kuriais metais Pirmojo pasaulinio karo fronte įvyko garsiosios Kalėdų paliaubos?",a:"1914",w:["1916","1918","1912"]},
- {l:3,q:"Kas buvo karūnuotas imperatoriumi per Kalėdas 800 m.?",a:"Karolis Didysis",w:["Julijus Cezaris","Napoleonas","Konstantinas"]},
- {l:3,q:"Kieno vadovaujama puritonų valdžia Anglijoje uždraudė Kalėdų šventimą?",a:"Oliverio Kromvelio",w:["Karolio I","Henriko VIII","Viljamo Oranžiečio"]}
+ {l:2,q:"Iš ko buvo pagaminta pirmoji Kalėdų eglė?",a:"Žąsies plunksnų",w:["Kalakutų plunksnų","Palmės lapų","Figmedžių lapų"]},
+ {l:3,q:"Kas buvo karūnuotas imperatoriumi per Kalėdas?",a:"Karolis Didysis",w:["Julijus Cezaris","Napoleonas","Konstantinas"]},
+ {l:3,q:"Kuri šalis išrado kalėdines atvirutes?",a:"Anglija",w:["Vokietija","Švedija","Naujoji Zelandija"]}
 ]},
 {name:"Knygos", icon:"book", q:[
  {l:1,q:"Kas parašė „Kalėdų giesmę“?",a:"Charles Dickens",w:["Jane Austen","Mark Twain","Lewis Carroll"]},
