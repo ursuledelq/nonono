@@ -70,5 +70,24 @@ hintImg2:"nico.jpg",a:"Bilbao Athletic",w:["Atlético Madrid","AFC Bournemouth",
  {l:2,q:"Kas parašė „Kaip Grinčas pavogė Kalėdas“?",a:"Dr. Seuss",w:["Roald Dahl","A. A. Milne","Maurice Sendak"]},
  {l:3,q:"Kas parašė novelę „Magų dovana“?",a:"O. Henry",w:["Edgar Allan Poe","Washington Irving","Louisa May Alcott"]},
  {l:3,q:"Kam priskiriamas eilėraštis „Apsilankymas pas šv. Mikalojų“?",a:"Clement Clarke Moore",w:["H. C. Andersen","H. W. Longfellow","Rudyard Kipling"]}
+]},
+{name:"Statistika", icon:"chart", q:[
+ {l:1,q:"KLAUSIMAS 1",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+ {l:1,q:"KLAUSIMAS 2",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+ {l:2,q:"KLAUSIMAS 3",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+ {l:2,q:"KLAUSIMAS 4",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+ {l:3,q:"KLAUSIMAS 5",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+ {l:3,q:"KLAUSIMAS 6",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]}
+]},
+{name:"Eglutės", icon:"tree", q:[
+ {l:1,q:"KLAUSIMAS 1",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+ {l:1,q:"KLAUSIMAS 2",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+ {l:1,q:"KLAUSIMAS 3",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+ {l:2,q:"KLAUSIMAS 4",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+ {l:2,q:"KLAUSIMAS 5",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+ {l:2,q:"KLAUSIMAS 6",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+ {l:3,q:"KLAUSIMAS 7",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+ {l:3,q:"KLAUSIMAS 8",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]},
+ {l:3,q:"KLAUSIMAS 9",a:"Teisingas",w:["Neteisingas A","Neteisingas B","Neteisingas C"]}
 ]}
 ];
