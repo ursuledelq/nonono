@@ -40,10 +40,12 @@ hintImg2:"nico.jpg",a:"Bilbao Athletic",w:["Atlético Madrid","AFC Bournemouth",
 {name:"Tradicijos", icon:"tree", q:[
  {l:1,q:"Po kuo bučiuojamasi per Kalėdas?",a:"Amalu",w:["Eglės šaka","Žvake","Vainiku"]},
  {l:1,q:"Kurią dieną Kalėdas švenčia dauguma šalių?",a:"Gruodžio 25 d.",w:["Gruodžio 24 d.","Sausio 6 d.","Gruodžio 1 d."]},
- {l:2,q:"Kada minima Šv. Mikalojaus diena?",a:"Gruodžio 6 d.",w:["Gruodžio 25 d.","Gruodžio 13 d.","Gruodžio 31 d."]},
- {l:2,q:"Kurioje šalyje Sinterklaasas atplaukia garlaiviu iš Ispanijos?",a:"Nyderlanduose",w:["Belgijoje","Austrijoje","Danijoje"]},
- {l:3,q:"Ką Katalonijoje daro „Caga Tió“ rąstas?",a:"„Iškakoja“ dovanas",w:["Uždega Kalėdų ugnį","Sudeginamas vidurnaktį","Paslepia žvaigždę"]},
- {l:3,q:"Kiek Kalėdų vaikinų (Yule Lads) aplanko Islandijos vaikus?",a:"13",w:["12","9","24"]}
+ {l:2,q:"Kas yra laikoma Kalėdų simboliu Graikijoje?",a:"Laivai",w:["Krabai","Datulės","Švyturiai"]},
+ {l:2,q:"Kas suvalgo nedorus vaikus per Kalėdas Islandijoje?",a:"Yule Katinas",w:["Yule Ožka","Yule Lapinas","Yule Kiaulė"]},
+ {l:2,q:"Ką Suomiai valgo per Kalėdas?",a:"Ryžių košę",w:["Grikius","Keptą menkę","Raugintų kopūstų sriubą"]},
+ {l:3,q:"Kas, anot danų, saugo namus per Kalėdas?",a:"Nykštukai",w:["Kalnų ožys","Troliai","Jūrų arklys"]},
+ {l:3,q:"Kaip vadinamos Kalėdinės mišios Portugalijoje?",a:"Gaidžio mišios",w:["Šuns mišios","Asilo mišios","Menkės mišios"]},
+ {l:3,q:"Ką airiai palieka ant palangų prieš Kalėdas?",a:"Raudonas žvakes",w:["Žąsies plunksnas","Nuluptus mandarinus","Iškeptą pyragą"]}
 ]},
 {name:"Istorija", icon:"glass", q:[
  {l:1,q:"Iš ko buvo pagaminta pirmoji Kalėdų eglė?",a:"Žąsies plunksnų",w:["Kalakutų plunksnų","Palmės lapų","Figmedžių lapų"]},
