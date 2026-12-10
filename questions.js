@@ -4,8 +4,7 @@ const QUIZ = [
  {l:1,q:"Kas dainuoja „All I Want for Christmas Is You“?",a:"Mariah Carey",w:["Céline Dion","Whitney Houston","Madonna"]},
  {l:3,q:"Kokia grupė 1984 m. įrašė „Do They Know It’s Christmas?“",a:"Band Aid",w:["Live Aid","USA for Africa","Wham!"]},
  {l:2,q:"Kuri šalis kalėdinės muzikos „Spotify“ klausosi daugiausia?",a:"Filipinai",w:["Bangladešas","Peru","Belgija"]},
- {l:2,q:"Kurioje šalyje 1818 m. pirmą kartą nuskambėjo „Tyli naktis“?",a:"Austrijoje",w:["Vokietijoje","Šveicarijoje","Italijoje"]},
- {l:3,q:"Kiek kartų daina „All I want for Christmas Is You?“ atsidūrė Billboard top 100?",a:"78",w:["100","62","147"]},
+ {l:2,q:"Kurioje šalyje 1818 m. pirmą kartą nuskambėjo „Tyli naktis“?",a:"Austrijoje",w:["Vokietijoje","Šveicarijoje","Italijoje"]}
 ]},
 {name:"Filmai", icon:"film", q:[
  {l:1,q:"Kuris Kalėdinis filmas yra žiūrimiausias Anglijoje?",a:"Vienas namuose",w:["Elfas","Grinčas","Poliarinis ekspresas"]},
@@ -29,24 +28,16 @@ hintImg2:"nico.jpg",a:"Bilbao Athletic",w:["Atlético Madrid","AFC Bournemouth",
   {l:3,q:"Kuriam klubui priklauso šis kalėdinis šūkis?",img:"blancos1.jpeg", hintImg1:"https://i.scdn.co/image/ab6761610000e5eb47e91bd1a77228925e30b156", hintImg2:"https://i.pinimg.com/1200x/00/9e/f9/009ef909ac7955365f6e20ca75a54ab8.jpg",a:"Real Madrid",w:["Barcelona","Real Betis","Sevilla"]},
  {l:3,q:"Kuriam klubui priklauso šis kalėdinis šūkis?",img:"twas.jpeg", hintImg1:"https://2.bp.blogspot.com/_c-6rLAbrlvU/TAwR-EwPX-I/AAAAAAAABDs/46LNp9iUzAE/s1600/IMG_5723.JPG",hintImg2:"https://tse2.mm.bing.net/th/id/OIP.Q2FBp5sHauMEADDzfBrqygHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",a:"Arsenal",w:["AFC Bournemouth","Nottingham Forest","Fulham"]}
 ]},
-{name:"Virtuvė", icon:"fork", q:[
- {l:1,q:"Koks itališkas saldus pyragas valgomas per Kalėdas?",a:"Panetonė",w:["Fokača","Čiabata","Grisinai"]},
- {l:1,q:"Koks itališkas saldus pyragas valgomas per Kalėdas?",a:"Panetonė",w:["Fokača","Čiabata","Grisinai"]},
- {l:2,q:"Kiek patiekalų tradiciškai būna Kūčių stale?",a:"12",w:["7","9","14"]},
- {l:2,q:"Kiek patiekalų tradiciškai būna Kūčių stale?",a:"12",w:["7","9","14"]},
- {l:3,q:"Koks portugalų žuvies patiekalas patiekiamas Kūčių vakarą?",a:"Bacalhau (sūdyta menkė)",w:["Sardinės ant grotelių","Jūros gėrybių ryžiai","Žuvienė"]},
- {l:3,q:"Kaip vadinamas Kūčių gėrimas, daromas iš aguonų?",a:"Aguonų pienas",w:["Kvasas","Midus","Gira"]}
-]},
 {name:"Tradicijos", icon:"tree", q:[
  {l:1,q:"Po kuo bučiuojamasi per Kalėdas?",a:"Amalu",w:["Eglės šaka","Žvake","Vainiku"]},
- {l:1,q:"Kurią dieną Kalėdas švenčia dauguma šalių?",a:"Gruodžio 25 d.",w:["Gruodžio 24 d.","Sausio 6 d.","Gruodžio 1 d."]},
+ {l:1,q:"Ką Suomiai valgo per Kalėdas?",a:"Ryžių košę",w:["Grikius","Keptą menkę","Raugintų kopūstų sriubą"]},
  {l:2,q:"Kas yra laikoma Kalėdų simboliu Graikijoje?",a:"Laivai",w:["Krabai","Datulės","Švyturiai"]},
  {l:2,q:"Kas suvalgo nedorus vaikus per Kalėdas Islandijoje?",a:"Yule Katinas",w:["Yule Ožka","Yule Lapinas","Yule Kiaulė"]},
- {l:2,q:"Ką Suomiai valgo per Kalėdas?",a:"Ryžių košę",w:["Grikius","Keptą menkę","Raugintų kopūstų sriubą"]},
+ {l:2,q:"Ką per Kalėdas degina Guatemaloje?",a:"Velnią",w:["Kėdes","Nesėkmes","Pinigus"]},
  {l:3,q:"Kas, anot danų, saugo namus per Kalėdas?",a:"Nykštukai",w:["Kalnų ožys","Troliai","Jūrų arklys"]},
  {l:3,q:"Kaip vadinamos Kalėdinės mišios Portugalijoje?",a:"Gaidžio mišios",w:["Šuns mišios","Asilo mišios","Menkės mišios"]},
- {l:3,q:"Ką airiai palieka ant palangų prieš Kalėdas?",a:"Raudonas žvakes",w:["Žąsies plunksnas","Nuluptus mandarinus","Iškeptą pyragą"]}
-]},
+ {l:3,q:"Ką airiai palieka ant palangių prieš Kalėdas?",a:"Raudonas žvakes",w:["Žąsies plunksnas","Nuluptus mandarinus","Iškeptą pyragą"]}
+]}, 
 {name:"Istorija", icon:"glass", q:[
  {l:1,q:"Iš ko buvo pagaminta pirmoji Kalėdų eglė?",a:"Žąsies plunksnų",w:["Kalakutų plunksnų","Palmės lapų","Figmedžių lapų"]},
  {l:1,q:"Iš kurio šventojo yra kildinamas Kalėdų Senelis?",a:"Šv. Mikalojus",w:["Šv. Petras","Šv. Jurgis","Šv. Pranciškus"]},
