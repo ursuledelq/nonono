@@ -9,11 +9,11 @@ const QUIZ = [
 ]},
 {name:"Filmai", icon:"film", q:[
  {l:1,q:"Kuris Kalėdinis filmas yra žiūrimiausias Anglijoje?",a:"Vienas namuose",w:["Elfas","Grinčas","Poliarinis ekspresas"]},
- {l:1,q:"Kuo vardu Grinčo šuo?",a:"Maksas",w:["Reksas","Badis","Tobis"]},
+ {l:1,q:"Kuo vardu Grinčo šuo?",a:"Maksas",w:["Reksas","Volfis","Tobis"]},
  {l:2,q:"Į kurį miestą keliauja Badis ieškoti savo tėvo filme „Elfas“?",a:"Niu Jorką",w:["Čikagą","Bostoną","Filadelfiją"]},
  {l:2,q:"Kokia pravarde vadinama vagių pora, bandanti įsilaužti į Makalisterių namus, filme „Vienas namuose“?",a:"Šlapieji banditai",w:["Purvinieji plėšikai","Durų laužytojai","Auksiniai santechnikai"]},
- {l:3,q:"Kuriame 1983 m. filme Ralfis svajoja apie oro šautuvą?",a:"Kalėdų istorija",w:["Kalėdų atostogos","Gremlinai","Skrudžas"]},
- {l:3,q:"Kas dainuoja Džeko Skeletono dainas filme „Košmaras prieš Kalėdas“?",a:"Danny Elfman",w:["Chris Sarandon","Tim Burton","Henry Selick"]}
+ {l:3,q:"Iš ko buvo pagamintas Grinčo kostiumas?",a:"Jakų kailio",w:["Ožių plaukų","Alpakos vilos","Kupranugario kailio"]},
+ {l:3,q:"Kokia yra Jacko Skellingtono pravardė Helovino miestelyje, filme „Košmaras prieš Kalėdas“?",a:"Moliūgų karalius",w:["Kalėdų vaiduoklis","Skeletų valdovas","Meduolių princas"]}
 ]},
 {name:"Futbolas", icon:"ball", q:[
  {l:1,q:"Kuriam klubui priklauso ši kalėdinė reklama?",img:"Chels.png", hintImg1:"chels3.png",
@@ -32,12 +32,9 @@ hintImg2:"nico.jpg",a:"Bilbao Athletic",w:["Atlético Madrid","AFC Bournemouth",
 {name:"Virtuvė", icon:"fork", q:[
  {l:1,q:"Koks itališkas saldus pyragas valgomas per Kalėdas?",a:"Panetonė",w:["Fokača","Čiabata","Grisinai"]},
  {l:1,q:"Koks itališkas saldus pyragas valgomas per Kalėdas?",a:"Panetonė",w:["Fokača","Čiabata","Grisinai"]},
- {l:1,q:"Koks paukštis dažniausiai kepamas britų Kalėdų stalui?",a:"Kalakutas",w:["Fazanas","Antis","Putpelė"]},
  {l:2,q:"Kiek patiekalų tradiciškai būna Kūčių stale?",a:"12",w:["7","9","14"]},
  {l:2,q:"Kiek patiekalų tradiciškai būna Kūčių stale?",a:"12",w:["7","9","14"]},
- {l:2,q:"Kuri greito maisto grandinė yra Kalėdų tradicija Japonijoje?",a:"KFC",w:["McDonald’s","Burger King","Subway"]},
  {l:3,q:"Koks portugalų žuvies patiekalas patiekiamas Kūčių vakarą?",a:"Bacalhau (sūdyta menkė)",w:["Sardinės ant grotelių","Jūros gėrybių ryžiai","Žuvienė"]},
- {l:3,q:"Kaip vadinamas Kūčių gėrimas, daromas iš aguonų?",a:"Aguonų pienas",w:["Kvasas","Midus","Gira"]},
  {l:3,q:"Kaip vadinamas Kūčių gėrimas, daromas iš aguonų?",a:"Aguonų pienas",w:["Kvasas","Midus","Gira"]}
 ]},
 {name:"Tradicijos", icon:"tree", q:[
