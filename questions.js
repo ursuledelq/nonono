@@ -3,7 +3,8 @@ const QUIZ = [
 {name:"Muzika", icon:"music", q:[
  {l:1,q:"Kas dainuoja „All I Want for Christmas Is You“?",a:"Mariah Carey",w:["Céline Dion","Whitney Houston","Madonna"]},
  {l:3,q:"Kokia grupė 1984 m. įrašė „Do They Know It’s Christmas?“",a:"Band Aid",w:["Live Aid","USA for Africa","Wham!"]},
- {l:2,q:"Kuri šalis kalėdinės muzikos „Spotify“ klausosi daugiausia?",a:"Filipinai",w:["Bangladešas","Peru","Belgija"]},
+ {l:2,q:"Kuri Kalėdinė daina turi daugiausiai perklausų „Spotify“ platformoje?“",a:"All I Want for Christmas Is You",w:["Last Chrismas","Jingle Bell Rock","Feliz Navidad"]},
+ {l:3,q:"Kuri šalis kalėdinės muzikos „Spotify“ klausosi daugiausia?",a:"Filipinai",w:["Bangladešas","Peru","Belgija"]},
  {l:2,q:"Kurioje šalyje 1818 m. pirmą kartą nuskambėjo „Tyli naktis“?",a:"Austrijoje",w:["Vokietijoje","Šveicarijoje","Italijoje"]}
 ]},
 {name:"Filmai", icon:"film", q:[
