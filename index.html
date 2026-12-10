@@ -188,24 +188,21 @@ const dormer=t=>`<div class="win" style="--cu:${["#e08a2c","#e9c27a","#b32a1e"][
 const gwin=`<div class="win" style="--cu:#e08a2c"><i class="gar"></i><span class="glass ch"><span class="cu l"></span><span class="cu r"></span><span class="wr">${WR}</span></span><span class="sill"></span></div>`;
 
 function home(){
-  const n=QUIZ.length,top=n>=9?6:n-1;
-  const others=QUIZ.slice(0,top),h=Math.ceil(others.length/2);
   const row=(arr,off)=>`<div class="wall">${arr.map((c,k)=>win(c,k+off)).join("")}</div>`;
-  const dc=QUIZ[top];
   const gw=i=>QUIZ[i]?win(QUIZ[i],i).replace('<span class="glass"','<i class="gar"></i><span class="glass"'):gwin;
   $("app").innerHTML=`<h1><span class="cap">Kalėdinė</span><span class="big">Viktorina</span></h1><div class="star">✦</div>
   <div class="house">
     <div class="chim"><i class="sm"></i><i class="sm"></i><i class="sm"></i></div>
     <div class="roof">${dormer(0)}${dormer(1)}${dormer(2)}</div>
     <div class="ledge"></div>
-    ${row(others.slice(0,h),0)}
+    ${row(QUIZ.slice(0,3),0)}
     ${GARLAND}
-    ${row(others.slice(h),h)}
+    ${row(QUIZ.slice(3,6),3)}
     <div class="ledge"></div>
-    <div class="wall gf">${gw(top)}
+    <div class="wall gf">${gw(6)}
       <div class="doorw"><svg class="bow"><use href="#bow"/></svg>
-        <div class="door${isDone(dc)}"><span class="num">${top+1}</span><span class="pl">${svg(dc.icon)}<b>${dc.name}</b></span></div></div>
-      ${gw(top+1)}</div>
+        <div class="door"></div></div>
+      ${gw(7)}</div>
     <div class="steps"></div>
   </div>
   <div class="snow">${TREE.replace('class="tr"','class="tr2"')}<button class="link" onclick="reset()">Pradėti iš naujo</button></div>`;
