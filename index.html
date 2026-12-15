@@ -94,51 +94,13 @@ button.win:hover{transform:translateY(-4px);box-shadow:0 0 0 3px var(--stone),0 
 .lv{margin-top:24px}.lv:first-child{margin-top:0}
 .lb{display:inline-block;background:var(--cream);color:var(--ink);padding:5px 24px 6px;border:2px solid var(--red);box-shadow:0 0 0 3px var(--cream);margin-bottom:18px}
 .lb h3{font-weight:600;font-size:21px;line-height:1.1}.lb p{font-size:15px;opacity:.75;line-height:1.1}
-
-
-.pair{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;max-width:540px;margin:0 auto;align-items:center}
-.candy-btn{
-  position:relative;
-  display:grid;place-items:center;overflow:hidden;
-  background-color:var(--wine);
-  background-image:var(--candy-img);
-  background-size:cover;background-position:center;
-  border:3px solid var(--gold);
-  box-shadow:0 6px 12px rgba(0,0,0,.42),inset 0 0 0 2px rgba(255,253,248,.45);
-  transition:transform .2s,filter .2s,box-shadow .2s;
-  isolation:isolate;
-}
-.candy-btn::before{
-  content:"";position:absolute;inset:0;z-index:-1;
-  background:radial-gradient(circle at 50% 50%,rgba(40,8,4,.68) 0%,rgba(40,8,4,.35) 75%,rgba(40,8,4,.58) 100%);
-}
-.candy-btn:hover{
-  transform:translateY(-3px) scale(1.03);
-  filter:brightness(1.08);
-  box-shadow:0 10px 18px rgba(0,0,0,.52),0 0 14px rgba(201,162,74,.45);
-}
-
-.candy-btn.sq{
-  flex:0 0 112px;width:112px;height:112px;
-  border-radius:12px;
-}
-
-.candy-btn.rect{
-  flex:1 1 182px;max-width:216px;height:92px;
-  border-radius:14px;
-}
-
-.candy-num{
-  position:relative;z-index:2;
-  font-family:Oswald,sans-serif;font-size:clamp(42px,10vw,56px);line-height:1;
-  color:var(--gold);
-  -webkit-text-stroke:1.5px var(--wine);
-  text-shadow:0 3px 8px rgba(0,0,0,.8);
-  paint-order:stroke;
-}
-.candy-btn.open{filter:saturate(.55) brightness(.92)}
-.candy-btn.open::before{background:rgba(244,232,218,.78)}
-.candy-btn.open .candy-num{font-size:38px;-webkit-text-stroke:0;text-shadow:none;color:var(--red)}
+.pair{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;max-width:520px;margin:0 auto}
+.d{position:relative;flex:1 1 130px;max-width:155px;aspect-ratio:1/1;background:var(--wine);color:var(--cream);border:2px solid var(--red);box-shadow:inset 0 0 0 4px var(--wine),inset 0 0 0 5px var(--gold),0 0 0 3px var(--stone);display:grid;place-items:center;transition:transform .2s}
+.d::before{content:"";position:absolute;top:-11px;left:-6px;right:-6px;height:11px;background:var(--snowc);border-radius:12px 12px 5px 5px}
+.d:hover{transform:scale(1.04)}
+.d span{font-family:Oswald,sans-serif;font-size:clamp(46px,14vw,68px);color:var(--gold);-webkit-text-stroke:1.5px var(--cream);paint-order:stroke}
+.d.open{background:#e7d5c2;box-shadow:inset 0 0 0 4px #e7d5c2,inset 0 0 0 5px var(--red),0 0 0 3px var(--stone)}
+.d.open span{font-size:40px;-webkit-text-stroke:0;color:var(--red)}
 
 /* Modalas: kairėje 1 užuomina, centre klausimas, dešinėje 2 užuomina */
 .ov{
@@ -192,6 +154,7 @@ button.win:hover{transform:translateY(-4px);box-shadow:0 0 0 3px var(--stone),0 
 .lb-cap{font-family:Oswald,sans-serif;font-size:16px;letter-spacing:.05em;text-transform:uppercase;color:var(--cream)}
 .lb-cls{background:var(--wine);color:var(--cream);padding:8px 20px;font-size:18px;border:2px solid var(--gold)}
 
+/* Siauresniuose ekranuose užuominos keliasi po kortele */
 @media(max-width:900px){
   .ov{flex-direction:column;align-items:center;justify-content:flex-start}
   .card{flex:none;max-width:560px;max-height:none;overflow-y:visible}
@@ -199,6 +162,7 @@ button.win:hover{transform:translateY(-4px);box-shadow:0 0 0 3px var(--stone),0 
   .hint-img{min-width:0;max-height:min(55vh,420px)}
 }
 
+/* didelio teksto režimas */
 body.xl .card{flex-basis:min(680px,50vw);padding:34px 32px}
 body.xl .side-slot{flex-basis:clamp(380px, 36vw, 560px)}
 body.xl .card h2{font-size:clamp(32px,4.5vw,52px)}
@@ -263,13 +227,6 @@ const GARLAND=`<svg class="gar-sw" viewBox="0 0 600 70" aria-hidden="true"><path
 const LV={1:["1 taškas","Lengvas"],2:["2 taškai","Vidutinis"],3:["3 taškai","Sunkus"]};
 const KEY="kaledine-viktorina-v1";
 const CU=["#e08a2c","#b32a1e","#e9c27a"];
-const CANDY_IMGS=[
-  "https://i.pinimg.com/736x/87/c6/7a/87c67abab49c9ffcfe3b32064606bf4d.jpg",
-  "https://i.pinimg.com/1200x/a2/d9/21/a2d9212a5748efcf4cea731127727b61.jpg",
-  "https://i.pinimg.com/736x/74/d5/93/74d593ed075b25ede491dee8e92fd066.jpg",
-  "https://i.pinimg.com/1200x/91/86/a2/9186a29fc6efca4ec668cf05a7cf4097.jpg",
-  "https://i.pinimg.com/1200x/be/5a/10/be5a10a8966a78d0ce261355ecfc0bf4.jpg"
-];
 const $=id=>document.getElementById(id);
 let S=load();
 function load(){try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.d)return s}catch(e){}return{d:{}}}
@@ -329,14 +286,8 @@ function cat(ci){
     const got=d.filter(i=>c.q[i].l==l);
     h+=`<div class="lv"><div class="lb"><h3>${LV[l][1]}</h3><p>${LV[l][0]} už teisingą atsakymą</p></div><div class="pair">`;
     idx.forEach((_,k)=>{
-      const shapeClass=k%2===0?"sq":"rect";
-      const bgImg=CANDY_IMGS[(ci+l+k)%CANDY_IMGS.length];
-      if(got[k]!==undefined){
-        h+=`<button class="candy-btn ${shapeClass} open" style="--candy-img:url('${bgImg}')" onclick="show(${ci},${got[k]})" aria-label="Peržiūrėti klausimą"><span class="candy-num">❄</span></button>`;
-      }else{
-        h+=`<button class="candy-btn ${shapeClass}" style="--candy-img:url('${bgImg}')" onclick="draw(${ci},${l})" aria-label="Atidaryti langelį"><span class="candy-num">${l}</span></button>`;
-      }
-    });
+      h+=got[k]!==undefined?`<button class="d open" onclick="show(${ci},${got[k]})" aria-label="Peržiūrėti klausimą"><span>❄</span></button>`
+        :`<button class="d" onclick="draw(${ci},${l})" aria-label="Atidaryti langelį"><span>${l}</span></button>`});
     h+=`</div></div>`});
   $("app").innerHTML=h+`</div><div class="snow" style="height:90px"></div>`;
 }
