@@ -45,7 +45,7 @@ hintImg2:"nico.jpg",a:"Bilbao Athletic",w:["Atlético Madrid","AFC Bournemouth",
  {l:2,q:"Kuri šalis išrado kalėdines atvirutes?",a:"Anglija",w:["Vokietija","Švedija","Naujoji Zelandija"]},
  {l:2,q:"Kuri šalis 1647 m. buvo laikinai uždraudusi Kalėdų šventimą?", a:"Anglija", w:["Turkija","Japonija","Vokietija"]},
  {l:3,q:"Kas buvo karūnuotas imperatoriumi per Kalėdas?",a:"Karolis Didysis",w:["Julijus Cezaris","Napoleonas","Konstantinas"]},
- {l:3,q:"Kuri šalis pirmoji atnešė krikščioniškas Kalėdas į Japoniją?",a:"Portugalija",w:["Olandija","JAV","Persija"]}
+ {l:3,q:"Kuri šalis pirmoji atnešė krikščioniškas Kalėdas į Japoniją?", img:"https://i.pinimg.com/1200x/b1/e0/b1/b1e0b19efc17d129a75fefa31a9f42e7.jpg",a:"Portugalija",w:["Olandija","JAV","Persija"]}
 ]},
 {name:"Knygos", icon:"book", q:[
  {l:1,q:"Kas parašė „Kalėdų giesmę“?",a:"Charles Dickens",w:["Jane Austen","Mark Twain","Lewis Carroll"]},
