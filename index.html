@@ -124,8 +124,9 @@ button.win:hover{transform:translateY(-4px);box-shadow:0 0 0 3px var(--stone),0 
 @keyframes pop{from{transform:scale(.93);opacity:0}}
 .tag{font-family:Oswald,sans-serif;font-size:15px;color:var(--red);margin-bottom:8px}
 .card h2{font-size:clamp(22px,5.2vw,29px);font-weight:600;line-height:1.2;margin-bottom:14px}
-.q-img{display:block;max-width:100%;max-height:min(36vh,260px);margin:0 auto 14px;border:2px solid var(--red);padding:4px;background:#fff7ec;object-fit:contain}
-.hint-img{display:block;width:100%;min-width:260px;max-height:min(72vh,620px);margin:0 auto;border:2px solid var(--gold);padding:4px;background:#fff7ec;object-fit:contain}
+.q-img{display:block;max-width:100%;max-height:min(36vh,260px);margin:0 auto 14px;border:2px solid var(--red);padding:4px;background:#fff7ec;object-fit:contain;cursor:zoom-in;transition:transform .18s}
+.hint-img{display:block;width:100%;min-width:260px;max-height:min(72vh,620px);margin:0 auto;border:2px solid var(--gold);padding:4px;background:#fff7ec;object-fit:contain;cursor:zoom-in;transition:transform .18s}
+.q-img:hover,.hint-img:hover{transform:scale(1.015)}
 .pic.ph{width:100%;padding:22px 10px;text-align:center;border:2px dashed var(--red);font-size:16px;opacity:.85;background:#fff7ec;color:var(--ink)}
 .hint-btn{display:inline-block;background:var(--wine);color:var(--cream);padding:9px 18px;font-size:18px;border:2px solid var(--gold)}
 .o{display:flex;gap:12px;width:100%;text-align:left;padding:10px 13px;margin-bottom:8px;border:2px solid var(--red);background:#fff7ec;font-size:20px;line-height:1.2}
@@ -136,6 +137,22 @@ button.win:hover{transform:translateY(-4px);box-shadow:0 0 0 3px var(--stone),0 
 .row{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
 .b{background:var(--wine);color:var(--cream);padding:9px 20px;font-size:19px;border:2px solid var(--gold)}
 .b.alt{background:transparent;color:var(--ink);border-color:var(--red)}
+
+/* Lightbox peržiūra */
+.lb-ov{
+  position:fixed;inset:0;background:rgba(16,3,2,.95);
+  display:none;flex-direction:column;align-items:center;justify-content:center;
+  gap:14px;padding:20px;z-index:20
+}
+.lb-ov.on{display:flex}
+.lb-img{
+  max-width:min(94vw,1400px);max-height:84vh;
+  border:3px solid var(--gold);padding:6px;background:#fff7ec;
+  object-fit:contain;animation:pop .2s
+}
+.lb-bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:center}
+.lb-cap{font-family:Oswald,sans-serif;font-size:16px;letter-spacing:.05em;text-transform:uppercase;color:var(--cream)}
+.lb-cls{background:var(--wine);color:var(--cream);padding:8px 20px;font-size:18px;border:2px solid var(--gold)}
 
 /* Siauresniuose ekranuose užuominos keliasi po kortele */
 @media(max-width:900px){
@@ -183,6 +200,14 @@ body.xl .b,body.xl .hint-btn{font-size:clamp(19px,2.2vw,25px);padding:11px 22px}
   <aside class="side-slot" id="hint-r" aria-label="2 užuomina"></aside>
 </div>
 
+<div class="lb-ov" id="lb" role="dialog" aria-modal="true" aria-label="Padidinta nuotrauka">
+  <img class="lb-img" id="lb-img" alt="">
+  <div class="lb-bar">
+    <span class="lb-cap" id="lb-cap"></span>
+    <button class="lb-cls" id="lb-cls">Uždaryti nuotrauką (Esc)</button>
+  </div>
+</div>
+
 <script src="questions.js"></script>
 <script>
 const IC={
@@ -208,6 +233,23 @@ function load(){try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.d)retu
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 const drawn=n=>S.d[n]||[];
 const isDone=c=>drawn(c.name).length>=c.q.length?" done":"";
+
+function openLightbox(src,caption=""){
+  const lb=$("lb");
+  const lbImg=$("lb-img");
+  $("lb-cap").textContent=caption;
+  lbImg.src=src;
+  lb.classList.add("on");
+  $("lb-cls").focus();
+}
+function closeLightbox(){
+  const lb=$("lb");
+  if(!lb.classList.contains("on"))return;
+  lb.classList.remove("on");
+  $("lb-img").src="";
+}
+$("lb-cls").onclick=closeLightbox;
+$("lb").onclick=e=>{if(e.target===$("lb"))closeLightbox()};
 
 function win(c,i){
   return `<button class="win${isDone(c)}" style="--cu:${CU[i%3]}" onclick="cat(${i})" aria-label="${c.name}"><span class="glass" style="animation-delay:${i*.6}s"><span class="cu l"></span><span class="cu r"></span></span><span class="sill"></span><span class="num">${i+1}</span><span class="pl">${svg(c.icon)}<b>${c.name}</b></span></button>`;
@@ -268,11 +310,13 @@ function show(ci,i){
   hintL.innerHTML="";
   hintR.innerHTML="";
 
-  function showImage(container,src,className){
+  function showImage(container,src,className,caption=""){
     const image=new Image();
     image.className=className;
-    image.alt="";
+    image.alt=caption;
+    image.title="Spustelėkite, kad padidintumėte";
     image.src=src;
+    image.onclick=()=>openLightbox(src,caption);
     image.onerror=()=>{
       image.remove();
       const placeholder=document.createElement("div");
@@ -284,7 +328,7 @@ function show(ci,i){
   }
 
   if(q.img){
-    showImage(pic,q.img,"q-img");
+    showImage(pic,q.img,"q-img","Klausimo nuotrauka");
   }
 
   const isFootball=c.icon==="ball"||/futbol/i.test(c.name);
@@ -296,7 +340,7 @@ function show(ci,i){
       b1.className="hint-btn";
       b1.textContent="1 užuomina";
       b1.onclick=()=>{
-        showImage(hintL,h1,"hint-img");
+        showImage(hintL,h1,"hint-img","1 užuomina");
         b1.remove();
       };
       hintL.appendChild(b1);
@@ -306,7 +350,7 @@ function show(ci,i){
       b2.className="hint-btn";
       b2.textContent="2 užuomina";
       b2.onclick=()=>{
-        showImage(hintR,h2,"hint-img");
+        showImage(hintR,h2,"hint-img","2 užuomina");
         b2.remove();
       };
       hintR.appendChild(b2);
@@ -316,7 +360,7 @@ function show(ci,i){
     button.className="hint-btn";
     button.textContent="Rodyti užuominą";
     button.onclick=()=>{
-      showImage(hintL,q.hintImg,"hint-img");
+      showImage(hintL,q.hintImg,"hint-img","Užuomina");
       button.remove();
     };
     hintL.appendChild(button);
@@ -336,8 +380,17 @@ function show(ci,i){
   $("ov").classList.add("on");$("ov").scrollTop=0;$("rev").focus();
   window.CUR=ci;
 }
-function close(){$("ov").classList.remove("on");cat(window.CUR)}
-addEventListener("keydown",e=>{if(e.key=="Escape"&&$("ov").classList.contains("on"))close()});
+function close(){
+  closeLightbox();
+  $("ov").classList.remove("on");
+  cat(window.CUR);
+}
+addEventListener("keydown",e=>{
+  if(e.key=="Escape"){
+    if($("lb").classList.contains("on")){closeLightbox();return}
+    if($("ov").classList.contains("on"))close();
+  }
+});
 function toggleXL(){const on=document.body.classList.toggle("xl");$("xl").setAttribute("aria-pressed",on);try{localStorage.setItem("kaledine-xl",on?"1":"0")}catch(e){}}
 try{if(localStorage.getItem("kaledine-xl")=="1"){document.body.classList.add("xl");$("xl").setAttribute("aria-pressed","true")}}catch(e){}
 function reset(){if(confirm("Pradėti iš naujo? Visi langeliai vėl bus uždaryti.")){S={d:{}};save();home()}}
