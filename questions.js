@@ -31,13 +31,13 @@ hintImg2:"nico.jpg",a:"Bilbao Athletic",w:["Atlético Madrid","AFC Bournemouth",
 ]},
 {name:"Tradicijos", icon:"tree", q:[
  {l:1,q:"Po kuo bučiuojamasi per Kalėdas?",a:"Amalu",w:["Eglės šaka","Žvake","Vainiku"]},
- {l:1,q:"Ką Suomiai valgo per Kalėdas?",a:"Ryžių košę",w:["Grikius","Keptą menkę","Raugintų kopūstų sriubą"]},
- {l:2,q:"Kas yra laikoma Kalėdų simboliu Graikijoje?",a:"Laivai",w:["Krabai","Datulės","Švyturiai"]},
- {l:2,q:"Kas suvalgo nedorus vaikus per Kalėdas Islandijoje?",a:"Yule Katinas",w:["Yule Ožka","Yule Lapinas","Yule Kiaulė"]},
+ {l:1,q:"Ką Suomiai valgo per Kalėdas?", img:"https://i.pinimg.com/736x/7d/54/ea/7d54ea1518c10a247a5b827555d5452b.jpg",a:"Ryžių košę",w:["Grikius","Keptą menkę","Raugintų kopūstų sriubą"]},
+ {l:2,q:"Kas yra laikoma Kalėdų simboliu Graikijoje?",img:"https://i.pinimg.com/1200x/a3/c7/f7/a3c7f70aff2877a0234486a402929cf1.jpg",a:"Laivai",w:["Krabai","Datulės","Švyturiai"]},
+ {l:2,q:"Kas suvalgo nedorus vaikus per Kalėdas Islandijoje?", img:"https://i.pinimg.com/736x/30/37/be/3037bec3d13bbf3ee48eed8f8f1e3351.jpg",a:"Yule Katinas",w:["Yule Ožka","Yule Lapinas","Yule Kiaulė"]},
  {l:2,q:"Ką per Kalėdas degina Guatemaloje?",a:"Velnią",w:["Kėdes","Nesėkmes","Pinigus"]},
- {l:3,q:"Kas, anot danų, saugo namus per Kalėdas?",a:"Nykštukai",w:["Kalnų ožys","Troliai","Jūrų arklys"]},
- {l:3,q:"Kaip vadinamos Kalėdinės mišios Portugalijoje?",a:"Gaidžio mišios",w:["Šuns mišios","Asilo mišios","Menkės mišios"]},
- {l:3,q:"Ką airiai palieka ant palangių prieš Kalėdas?",a:"Raudonas žvakes",w:["Žąsies plunksnas","Nuluptus mandarinus","Iškeptą pyragą"]}
+ {l:3,q:"Kas, anot danų, saugo namus per Kalėdas?", img:"https://i.pinimg.com/736x/ba/c7/c2/bac7c22cd460a46976a93b9f4d511f97.jpg",a:"Nykštukai",w:["Kalnų ožys","Troliai","Jūrų arklys"]},
+ {l:3,q:"Kaip vadinamos Kalėdinės mišios Portugalijoje?",img:"https://i.pinimg.com/736x/1c/02/d1/1c02d108b696f5a9586b21e79970de48.jpg",a:"Gaidžio mišios",w:["Šuns mišios","Asilo mišios","Menkės mišios"]},
+ {l:3,q:"Ką airiai palieka ant palangių prieš Kalėdas?",img:"https://i.pinimg.com/736x/35/c0/08/35c008c79654e5ec9d49b38918cbab60.jpg",a:"Raudonas žvakes",w:["Žąsies plunksnas","Nuluptus mandarinus","Obuolių pyragą"]}
 ]}, 
 {name:"Istorija", icon:"glass", q:[
  {l:1,q:"Iš ko buvo pagaminta pirmoji Kalėdų eglė?",a:"Žąsies plunksnų",w:["Kalakutų plunksnų","Palmės lapų","Figmedžių lapų"]},
