@@ -106,26 +106,26 @@ button.win:hover{transform:translateY(-4px);box-shadow:0 0 0 3px var(--stone),0 
 .ov{
   position:fixed;inset:0;background:rgba(40,8,4,.9);
   display:none;flex-direction:row;align-items:center;justify-content:center;
-  gap:16px;padding:16px;z-index:9;overflow:auto
+  gap:18px;padding:16px;z-index:9;overflow:auto
 }
 .ov.on{display:flex}
 .card{
   background:var(--cream);color:var(--ink);
   border:3px solid var(--red);outline:3px solid var(--cream);outline-offset:-10px;
-  flex:0 1 540px;width:100%;max-height:92vh;overflow-y:auto;
+  flex:0 1 520px;width:100%;max-height:94vh;overflow-y:auto;
   padding:26px 24px;text-align:left;animation:pop .25s
 }
 .side-slot{
-  flex:0 1 min(300px,26vw);max-height:92vh;overflow-y:auto;
-  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;
-  padding:6px 4px;animation:pop .25s
+  flex:0 1 clamp(340px, 34vw, 520px);max-height:94vh;overflow-y:auto;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
+  padding:6px;animation:pop .25s
 }
 .side-slot:empty{display:none}
 @keyframes pop{from{transform:scale(.93);opacity:0}}
 .tag{font-family:Oswald,sans-serif;font-size:15px;color:var(--red);margin-bottom:8px}
 .card h2{font-size:clamp(22px,5.2vw,29px);font-weight:600;line-height:1.2;margin-bottom:14px}
 .q-img{display:block;max-width:100%;max-height:min(36vh,260px);margin:0 auto 14px;border:2px solid var(--red);padding:4px;background:#fff7ec;object-fit:contain}
-.hint-img{display:block;width:100%;max-height:min(54vh,420px);margin:0 auto;border:2px solid var(--gold);padding:4px;background:#fff7ec;object-fit:contain}
+.hint-img{display:block;width:100%;min-width:260px;max-height:min(72vh,620px);margin:0 auto;border:2px solid var(--gold);padding:4px;background:#fff7ec;object-fit:contain}
 .pic.ph{width:100%;padding:22px 10px;text-align:center;border:2px dashed var(--red);font-size:16px;opacity:.85;background:#fff7ec;color:var(--ink)}
 .hint-btn{display:inline-block;background:var(--wine);color:var(--cream);padding:9px 18px;font-size:18px;border:2px solid var(--gold)}
 .o{display:flex;gap:12px;width:100%;text-align:left;padding:10px 13px;margin-bottom:8px;border:2px solid var(--red);background:#fff7ec;font-size:20px;line-height:1.2}
@@ -142,19 +142,19 @@ button.win:hover{transform:translateY(-4px);box-shadow:0 0 0 3px var(--stone),0 
   .ov{flex-direction:column;align-items:center;justify-content:flex-start}
   .card{flex:none;max-width:560px;max-height:none;overflow-y:visible}
   .side-slot{flex:none;width:100%;max-width:560px;max-height:none;overflow-y:visible}
-  .hint-img{max-height:min(45vh,340px)}
+  .hint-img{min-width:0;max-height:min(55vh,420px)}
 }
 
 /* didelio teksto režimas */
-body.xl .card{flex-basis:min(760px,56vw);padding:34px 32px}
-body.xl .side-slot{flex-basis:min(340px,22vw)}
+body.xl .card{flex-basis:min(680px,50vw);padding:34px 32px}
+body.xl .side-slot{flex-basis:clamp(380px, 36vw, 560px)}
 body.xl .card h2{font-size:clamp(32px,4.5vw,52px)}
 body.xl .tag{font-size:21px}
 body.xl .o{font-size:clamp(26px,3.6vw,40px);padding:15px 18px}
 body.xl .o i{min-width:32px}
 body.xl .ans{font-size:clamp(28px,4vw,44px)}
 body.xl .q-img{max-height:min(40vh,320px)}
-body.xl .hint-img{max-height:min(58vh,480px)}
+body.xl .hint-img{max-height:min(76vh,680px)}
 body.xl .b,body.xl .hint-btn{font-size:clamp(19px,2.2vw,25px);padding:11px 22px}
 #xl[aria-pressed="true"]{background:var(--ink);color:var(--cream)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
