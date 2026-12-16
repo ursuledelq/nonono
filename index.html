@@ -101,8 +101,7 @@ button.win:hover{transform:translateY(-4px);box-shadow:0 0 0 3px var(--stone),0 
 .d span{font-family:Oswald,sans-serif;font-size:clamp(46px,14vw,68px);color:var(--gold);-webkit-text-stroke:1.5px var(--cream);paint-order:stroke}
 .d.open{background:#e7d5c2;box-shadow:inset 0 0 0 4px #e7d5c2,inset 0 0 0 5px var(--red),0 0 0 3px var(--stone)}
 .d.open span{font-size:40px;-webkit-text-stroke:0;color:var(--red)}
-
-/* Modalas: kairėje 1 užuomina, centre klausimas, dešinėje 2 užuomina */
+  
 .ov{
   position:fixed;inset:0;background:rgba(40,8,4,.9);
   display:none;flex-direction:row;align-items:center;justify-content:center;
@@ -138,7 +137,6 @@ button.win:hover{transform:translateY(-4px);box-shadow:0 0 0 3px var(--stone),0 
 .b{background:var(--wine);color:var(--cream);padding:9px 20px;font-size:19px;border:2px solid var(--gold)}
 .b.alt{background:transparent;color:var(--ink);border-color:var(--red)}
 
-/* Lightbox peržiūra */
 .lb-ov{
   position:fixed;inset:0;background:rgba(16,3,2,.95);
   display:none;flex-direction:column;align-items:center;justify-content:center;
@@ -154,7 +152,6 @@ button.win:hover{transform:translateY(-4px);box-shadow:0 0 0 3px var(--stone),0 
 .lb-cap{font-family:Oswald,sans-serif;font-size:16px;letter-spacing:.05em;text-transform:uppercase;color:var(--cream)}
 .lb-cls{background:var(--wine);color:var(--cream);padding:8px 20px;font-size:18px;border:2px solid var(--gold)}
 
-/* Siauresniuose ekranuose užuominos keliasi po kortele */
 @media(max-width:900px){
   .ov{flex-direction:column;align-items:center;justify-content:flex-start}
   .card{flex:none;max-width:560px;max-height:none;overflow-y:visible}
@@ -331,7 +328,7 @@ function show(ci,i){
     showImage(pic,q.img,"q-img","Klausimo nuotrauka");
   }
 
-  const isFootball=c.icon==="ball"||/futbol/i.test(c.name);
+  const isFootball = c.icon === "ball" || /futbol/i.test(c.name) || c.name === "Istorija";
   if(isFootball){
     const h1=q.hintImg1||q.hintImg;
     const h2=q.hintImg2;
