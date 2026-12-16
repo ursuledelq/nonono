@@ -32,20 +32,20 @@ hintImg2:"nico.jpg",a:"Bilbao Athletic",w:["Atlético Madrid","AFC Bournemouth",
 {name:"Tradicijos", icon:"tree", q:[
  {l:1,q:"Po kuo bučiuojamasi per Kalėdas?",a:"Amalu",w:["Eglės šaka","Žvake","Vainiku"]},
  {l:1,q:"Ką Suomiai valgo per Kalėdas?", img:"https://i.pinimg.com/736x/7d/54/ea/7d54ea1518c10a247a5b827555d5452b.jpg",a:"Ryžių košę",w:["Grikius","Keptą menkę","Raugintų kopūstų sriubą"]},
- {l:2,q:"Kas yra laikoma Kalėdų simboliu Graikijoje?",img:"https://i.pinimg.com/1200x/a3/c7/f7/a3c7f70aff2877a0234486a402929cf1.jpg",a:"Laivai",w:["Krabai","Datulės","Švyturiai"]},
+ {l:2,q:"Kas yra laikoma Kalėdų simboliu Graikijoje?",img:"https://i.pinimg.com/1200x/d7/0a/45/d70a45370954007372da2783d65c8ab1.jpg",a:"Laivai",w:["Krabai","Datulės","Švyturiai"]},
  {l:2,q:"Kas suvalgo nedorus vaikus per Kalėdas Islandijoje?", img:"https://i.pinimg.com/736x/30/37/be/3037bec3d13bbf3ee48eed8f8f1e3351.jpg",a:"Yule Katinas",w:["Yule Ožka","Yule Lapinas","Yule Kiaulė"]},
  {l:2,q:"Ką per Kalėdas degina Guatemaloje?", img:"https://i.pinimg.com/736x/44/a6/d8/44a6d8f6486c33dc16cd13eb5fde96b6.jpg",a:"Velnią",w:["Kėdes","Nesėkmes","Pinigus"]},
- {l:3,q:"Kas, anot danų, saugo namus per Kalėdas?", img:"https://i.pinimg.com/1200x/d7/0a/45/d70a45370954007372da2783d65c8ab1.jpg",a:"Nykštukai",w:["Kalnų ožys","Troliai","Jūrų arklys"]},
+ {l:3,q:"Kas, anot danų, saugo namus per Kalėdas?", img:"https://i.pinimg.com/736x/cc/0e/b6/cc0eb6b712714271ff861c9a5967a669.jpg",a:"Nykštukai",w:["Kalnų ožys","Troliai","Jūrų arklys"]},
  {l:3,q:"Kaip vadinamos Kalėdinės mišios Portugalijoje?",img:"https://i.pinimg.com/736x/ba/c7/c2/bac7c22cd460a46976a93b9f4d511f97.jpg",a:"Gaidžio mišios",w:["Šuns mišios","Asilo mišios","Menkės mišios"]},
  {l:3,q:"Ką airiai palieka ant palangių prieš Kalėdas?",img:"https://i.pinimg.com/736x/3e/28/a6/3e28a6358eec77fdc8d2d91725f9ff87.jpg",a:"Raudonas žvakes",w:["Žąsies plunksnas","Nuluptus mandarinus","Obuolių pyragą"]}
 ]}, 
 {name:"Istorija", icon:"glass", q:[
- {l:1,q:"Iš ko buvo pagaminta pirmoji Kalėdų eglė?",a:"Žąsies plunksnų",w:["Kalakutų plunksnų","Palmės lapų","Figmedžių lapų"]},
+ {l:1,q:"Iš ko buvo pagaminta pirmoji Kalėdų eglė?",img:"https://i.pinimg.com/1200x/e3/9d/f2/e39df207befe40bc526d00d886c7a35a.jpg",a:"Žąsies plunksnų",w:["Kalakutų plunksnų","Palmės lapų","Figmedžių lapų"]},
  {l:1,q:"Iš kurio šventojo yra kildinamas Kalėdų Senelis?",a:"Šv. Mikalojus",w:["Šv. Petras","Šv. Jurgis","Šv. Pranciškus"]},
- {l:2,q:"Kuri šalis išrado kalėdines atvirutes?",a:"Anglija",w:["Vokietija","Švedija","Naujoji Zelandija"]},
+ {l:2,q:"Kuri šalis išrado kalėdines atvirutes?", img:"https://i.pinimg.com/736x/ed/8d/ce/ed8dce3f9218e5c60a436809daf23836.jpg",hintImg1:"https://www.english-heritage.org.uk/siteassets/home/0-about-us-new/04-news/search-news/2026/261127-macabre-christmas-cards/robin-and-dead-bird-12015079--the-david-pearson-collection-and-mary-evans-picture-library.jpg?w=1440&mode=none&scale=downscale&quality=60&anchor=&WebsiteVersion=20200219",hintImg2:"https://www.worldhistory.org/img/r/p/1500x1500/16778.png.webp?v=1733309759-1733309774",a:"Anglija",w:["Vokietija","Švedija","Naujoji Zelandija"]},
  {l:2,q:"Kuri šalis 1647 m. buvo laikinai uždraudusi Kalėdų šventimą?", a:"Anglija", w:["Turkija","Japonija","Vokietija"]},
  {l:3,q:"Kas buvo karūnuotas imperatoriumi per Kalėdas?",a:"Karolis Didysis",w:["Julijus Cezaris","Napoleonas","Konstantinas"]},
- {l:3,q:"Kuri šalis pirmoji atnešė krikščioniškas Kalėdas į Japoniją?", img:"https://i.pinimg.com/1200x/b1/e0/b1/b1e0b19efc17d129a75fefa31a9f42e7.jpg",a:"Portugalija",w:["Olandija","JAV","Persija"]}
+ {l:3,q:"Kuri šalis pirmoji atnešė krikščioniškas Kalėdas į Japoniją?", img:"https://i.pinimg.com/736x/30/37/be/3037bec3d13bbf3ee48eed8f8f1e3351.jpg",a:"Portugalija",w:["Olandija","JAV","Persija"]}
 ]},
 {name:"Knygos", icon:"book", q:[
  {l:1,q:"Kas parašė „Kalėdų giesmę“?",a:"Charles Dickens",w:["Jane Austen","Mark Twain","Lewis Carroll"]},
