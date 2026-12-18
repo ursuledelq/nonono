@@ -2,10 +2,10 @@
 const QUIZ = [
 {name:"Muzika", icon:"music", q:[
  {l:1,q:"Atspėk dainą iš ištraukos.",a:"All I Want for Christmas Is You",w:["Santa Tell Me","Snowman","All I need for Christmas"],audio:{ytId:"yXQViqx6GMY",startSeconds:137,durationSeconds:10}},
- {l:3,q:"Kokia grupė 1984 m. įrašė „Do They Know It’s Christmas?“",a:"Band Aid",w:["Live Aid","USA for Africa","Wham!"]},
- {l:2,q:"Kuri Kalėdinė daina turi daugiausiai perklausų „Spotify“ platformoje?“",a:"All I Want for Christmas Is You",w:["Last Chrismas","Jingle Bell Rock","Feliz Navidad"]},
- {l:3,q:"Kuri šalis kalėdinės muzikos „Spotify“ klausosi daugiausia?",a:"Filipinai",w:["Bangladešas","Peru","Belgija"]},
- {l:2,q:"Kurioje šalyje 1818 m. pirmą kartą nuskambėjo „Tyli naktis“?",a:"Austrijoje",w:["Vokietijoje","Šveicarijoje","Italijoje"]},
+ {l:3,q:"Atspėk dainą iš ištraukos.",a:"Do They Know It’s Christmas?",w:["Christmas in Africa","Give Love on Christmas Day","Do You Hear What I Hear?"], audio:{ytId:"XsCbFpn7fDo",startSeconds:117,durationSeconds:10}},
+ {l:2,q:"Atspėk dainą iš ištraukos.“",a:"It's the Most Wonderful Time of the Year",w:["The Holiday Season","Winter Wonderland","Christmas is Coming"], audio:{ytId:"9JQU_3Mx6xY",startSeconds:30,durationSeconds:10}},
+ {l:2,q:"Atspėk dainą iš ištraukos.",a:"Feliz Navidad",w:["Los campanilleros","I Wanna Wish You a Merry Christmas","Cumbia de Navidad"], audio:{ytId:"vgqBeesWH1Y",startSeconds:21,durationSeconds:10}},
+ {l:3,q:"Atspėk dainą iš ištraukos.",a:"Winter Wonderland",w:["Walking Through The Snow","Wonderful Christmastime","A Nonsense Christmas"], audio:{ytId:"KP1H-4jg5dE",startSeconds:54,durationSeconds:10}},
  {l:1,q:"Atspėk dainą iš ištraukos.",a:"Last Christmas",w:["Do They Know It’s Christmas?","All I Want for Christmas Is You","Jingle Bell Rock"],audio:{ytId:"E8gmARGvPlI",startSeconds:17,durationSeconds:10}}
 ]},
 {name:"Filmai", icon:"film", q:[
