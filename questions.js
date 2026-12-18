@@ -1,7 +1,7 @@
 
 const QUIZ = [
 {name:"Muzika", icon:"music", q:[
- {l:1,q:"Atspėk dainą iš ištraukos.",a:"„All I Want for Christmas Is You“",w:["Santa Tell Me","Snowman","All I need for Christmas",audio:{ytId:"yXQViqx6GMY",startSeconds:197,durationSeconds:10}},
+ {l:1,q:"Atspėk dainą iš ištraukos.",a:"„All I Want for Christmas Is You“",w:["Santa Tell Me","Snowman","All I need for Christmas"],audio:{ytId:"yXQViqx6GMY",startSeconds:197,durationSeconds:10}},
  {l:3,q:"Kokia grupė 1984 m. įrašė „Do They Know It’s Christmas?“",a:"Band Aid",w:["Live Aid","USA for Africa","Wham!"]},
  {l:2,q:"Kuri Kalėdinė daina turi daugiausiai perklausų „Spotify“ platformoje?“",a:"All I Want for Christmas Is You",w:["Last Chrismas","Jingle Bell Rock","Feliz Navidad"]},
  {l:3,q:"Kuri šalis kalėdinės muzikos „Spotify“ klausosi daugiausia?",a:"Filipinai",w:["Bangladešas","Peru","Belgija"]},
