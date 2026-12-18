@@ -30,7 +30,7 @@ hintImg2:"nico.jpg",a:"Bilbao Athletic",w:["Atlético Madrid","AFC Bournemouth",
  {l:3,q:"Kuriam klubui priklauso šis kalėdinis šūkis?",img:"twas.jpeg", hintImg1:"https://2.bp.blogspot.com/_c-6rLAbrlvU/TAwR-EwPX-I/AAAAAAAABDs/46LNp9iUzAE/s1600/IMG_5723.JPG",hintImg2:"https://tse2.mm.bing.net/th/id/OIP.Q2FBp5sHauMEADDzfBrqygHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",a:"Arsenal",w:["AFC Bournemouth","Nottingham Forest","Fulham"]}
 ]},
 {name:"Tradicijos", icon:"tree", q:[
- {l:1,q:"Po kuo bučiuojamasi per Kalėdas?",a:"Amalu",w:["Eglės šaka","Žvake","Vainiku"]},
+ {l:1,q:"Ką mainais į dovanas vaikai duoda Kalėdų Seneliui?",a:"Eilėraštį",w:["Žvakę","Sagą","Morką"]},
  {l:1,q:"Ką Suomiai valgo per Kalėdas?", img:"https://i.pinimg.com/736x/7d/54/ea/7d54ea1518c10a247a5b827555d5452b.jpg",a:"Ryžių košę",w:["Grikius","Keptą menkę","Raugintų kopūstų sriubą"]},
  {l:2,q:"Kas yra laikoma Kalėdų simboliu Graikijoje?",img:"https://i.pinimg.com/1200x/d7/0a/45/d70a45370954007372da2783d65c8ab1.jpg",a:"Laivai",w:["Krabai","Datulės","Švyturiai"]},
  {l:2,q:"Kas suvalgo nedorus vaikus per Kalėdas Islandijoje?", img:"https://i.pinimg.com/736x/30/37/be/3037bec3d13bbf3ee48eed8f8f1e3351.jpg",a:"Yule Katinas",w:["Yule Ožka","Yule Lapinas","Yule Kiaulė"]},
