@@ -63,12 +63,12 @@ hintImg2:"nico.jpg",a:"Bilbao Athletic",w:["Atlético Madrid","AFC Bournemouth",
  {l:2,q:"Kurioje Jungtinės Amerikos valstijoje šeimos daugiausiai išleidžia pinigų Kalėdinėms dovanoms",a:"Merilendas",w:["Oklahoma","Niu Jorkas","Mišiganas"]},
  {l:3,q:"Keliais procentais daugiau Starbuksas parduoda kavos Kalėdiniu laikotarpiu?",a:"20%",w:["5%","35%","10%"]}
 ]},
-{name:"Eglutės", icon:"tree", q:[
- {l:1,q:"Kurio miesto yra ši Kalėdinė eglutė?",img:"https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/774f/live/ebbbda40-f248-11f1-9dd6-fbf6818d6ef3.jpg.webp",a:"Niu Jorko",w:["Londono","Vašingtono","Sidnėjaus"]},
- {l:1,q:"Kurio miesto yra ši Kalėdinė eglutė?", img:"https://www.tv3.lt/usi/755x416/3/47/9e/65/479e659120ffc33a2b6ebab6b5d786e7.jpg?v=5.0.0.206&t=cr&s=755x416&m=3&f=/Uploads/UArticles/leadPhotos/8b/cc/0f/4e/8bcc0f4ede3b6d0edd4ca3bf987aaed6.jpg",a:"Vilniaus",w:["Rygos","Talino","Helsinkio"]},
- {l:2,q:"Kurio miesto yra ši Kalėdinė eglutė", img:"https://sportal365images.com/process/smp-images-production/pulse.ng/08122026/73f625e0-66fe-4cbd-88d6-5a9bd8b4d32e.jpg?operations=fit(770:)&format=webp",a:"Londono",w:["Berlyno","Amsterdamo","Helsinkio"]},
- {l:2,q:"Kurio miesto yra ši Kalėdinė eglutė", img:"https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d04c/live/840db680-f251-11f1-ab47-41c52e61b6df.jpg.webp",a:"Varšuvos",w:["Stokholmo","Oslo","Prahos"]},
- {l:3,q:"Kurio miesto yra ši Kalėdinė eglutė", img:"https://sportal365images.com/process/smp-images-production/pulse.ng/08122026/099dbc2d-d808-42c0-a750-90a13091829f.jpg?operations=fit(770:)&format=webp",a:"Romos",w:["Madrido","Atėnų","Lisabonos"]},
- {l:3,q:"Kurio miesto yra ši Kalėdinė eglutė", img:"https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6c34/live/d5dc0df0-f250-11f1-ab47-41c52e61b6df.jpg.webp",a:"Rio de Žaneiro",w:["Limos","Baku","Istambulo"]}
+{name:"Sveikinimai", icon:"tree", q:[
+ {l:1,q:"Kokia kalba yra šis sveikinimas?",img:"https://tse1.explicit.bing.net/th/id/OIP.G_0vuzJ72D1e-KFfGadTdgHaEo?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",a:"Latvių",w:["Suomių","Estų","Prūsų"]},
+ {l:1,q:"Kokia kalba yra šis sveikinimas?", img:"https://tse3.mm.bing.net/th/id/OIP.irgICbtPh5Jx3BZ6ZrjLBAHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",a:"Ispanų",w:["Rumunų","Vokiečių","Prancūzų"]},
+ {l:2,q:"Kokia kalba yra šis sveikinimas?", img:"https://i.pinimg.com/736x/45/59/98/4559986dc2f8842931cb6434acff8d52.jpg",a:"Kroatų",w:["Lenkų","Bulgarų","Graikų"]},
+ {l:2,q:"Kokia kalba yra šis sveikinimas?", img:"https://tse4.mm.bing.net/th/id/OIP.l-dzQjes3515hyPGvylF1wHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",a:"Vokiečių",w:["Danų","Švedų","Norvegų"]},
+ {l:3,q:"Kokia kalba yra šis sveikinimas?", img:"https://tse1.mm.bing.net/th/id/OIP.Ga7u4FEbcnIeVgvdZnjAfAHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",a:"Kinų",w:["Japonų","Korijiečių","Tailandiečių"]},
+ {l:3,q:"Kokia kalba yra šis sveikinimas?", img:"https://thumbs.dreamstime.com/b/text-happy-new-year-russian-blurred-background-decorated-christmas-tree-golden-ball-bokeh-celebration-st-january-text-204839675.jpg",a:"Airių",w:["Baskų","Kreolų","Škotų"]}
 ]}
 ];
