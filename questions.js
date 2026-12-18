@@ -44,6 +44,7 @@ hintImg2:"nico.jpg",a:"Bilbao Athletic",w:["Atlético Madrid","AFC Bournemouth",
  {l:1,q:"Iš kurio šventojo yra kildinamas Kalėdų Senelis?",a:"Šv. Mikalojus",w:["Šv. Petras","Šv. Jurgis","Šv. Pranciškus"]},
  {l:2,q:"Kuri šalis išrado kalėdines atvirutes?", img:"https://i.pinimg.com/736x/ed/8d/ce/ed8dce3f9218e5c60a436809daf23836.jpg",hintImg1:"https://assets.americanliterature.com/al/images/christmas-card/first-christmas-card.jpg",hintImg2:"https://birdspot.co.uk/wp-content/uploads/2025/04/victorian-dead-robin-christmas-card.jpg",a:"Anglija",w:["Vokietija","Švedija","Naujoji Zelandija"]},
  {l:2,q:"Kuri šalis 1647 m. buvo laikinai uždraudusi Kalėdų šventimą?", a:"Anglija", w:["Turkija","Japonija","Vokietija"]},
+ {l:2,q:"Kuri šalis 1510 įrengė pirmąją pasaulyje miesto eglę?", a:"Latvija", w:["Vokietija","Švedija","Vengrija"]},
  {l:3,q:"Kas buvo karūnuotas imperatoriumi per Kalėdas?",a:"Karolis Didysis",w:["Julijus Cezaris","Napoleonas","Konstantinas"]},
  {l:3,q:"Kuri šalis pirmoji atnešė krikščioniškas Kalėdas į Japoniją?", img:"https://i.pinimg.com/736x/30/37/be/3037bec3d13bbf3ee48eed8f8f1e3351.jpg",a:"Portugalija",w:["Olandija","JAV","Persija"]}
 ]},
