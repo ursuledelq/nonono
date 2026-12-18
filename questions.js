@@ -5,7 +5,8 @@ const QUIZ = [
  {l:3,q:"Kokia grupė 1984 m. įrašė „Do They Know It’s Christmas?“",a:"Band Aid",w:["Live Aid","USA for Africa","Wham!"]},
  {l:2,q:"Kuri Kalėdinė daina turi daugiausiai perklausų „Spotify“ platformoje?“",a:"All I Want for Christmas Is You",w:["Last Chrismas","Jingle Bell Rock","Feliz Navidad"]},
  {l:3,q:"Kuri šalis kalėdinės muzikos „Spotify“ klausosi daugiausia?",a:"Filipinai",w:["Bangladešas","Peru","Belgija"]},
- {l:2,q:"Kurioje šalyje 1818 m. pirmą kartą nuskambėjo „Tyli naktis“?",a:"Austrijoje",w:["Vokietijoje","Šveicarijoje","Italijoje"]}
+ {l:2,q:"Kurioje šalyje 1818 m. pirmą kartą nuskambėjo „Tyli naktis“?",a:"Austrijoje",w:["Vokietijoje","Šveicarijoje","Italijoje"]},
+ {l:3,q:"Atspėk dainą iš ištraukos.",a:"Wham! – Last Christmas",w:["Band Aid – Do They Know It’s Christmas?","Mariah Carey – All I Want for Christmas Is You","Bobby Helms – Jingle Bell Rock"],audio:{ytId:"E8gmARGvPlI",startSeconds:17,durationSeconds:10}}
 ]},
 {name:"Filmai", icon:"film", q:[
  {l:1,q:"Kuris Kalėdinis filmas yra žiūrimiausias Anglijoje?",a:"Vienas namuose",w:["Elfas","Grinčas","Poliarinis ekspresas"]},

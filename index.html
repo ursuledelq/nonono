@@ -128,6 +128,12 @@ button.win:hover{transform:translateY(-4px);box-shadow:0 0 0 3px var(--stone),0 
 .q-img:hover,.hint-img:hover{transform:scale(1.015)}
 .pic.ph{width:100%;padding:22px 10px;text-align:center;border:2px dashed var(--red);font-size:16px;opacity:.85;background:#fff7ec;color:var(--ink)}
 .hint-btn{display:inline-block;background:var(--wine);color:var(--cream);padding:9px 18px;font-size:18px;border:2px solid var(--gold)}
+.audio-box{margin:0 auto 14px;padding:14px;background:#fff7ec;border:2px solid var(--stone-d);text-align:center}
+.audio-box p{margin-bottom:8px;font-size:18px}
+.audio-box button:disabled{opacity:.6;cursor:wait}
+.audio-status{margin-top:8px;font-size:15px}
+.audio-box .cd{font-family:Oswald,sans-serif;font-weight:500;font-size:20px;color:var(--red);margin-left:8px}
+.audio-hidden{position:fixed;left:-9999px;top:0;width:200px;height:200px;opacity:.01;pointer-events:none}
 .o{display:flex;gap:12px;width:100%;text-align:left;padding:10px 13px;margin-bottom:8px;border:2px solid var(--red);background:#fff7ec;font-size:20px;line-height:1.2}
 .o i{font-family:Oswald,sans-serif;font-style:normal;color:var(--red);min-width:18px}
 .o.good{background:var(--green);color:#fff;border-color:var(--green)}
@@ -205,6 +211,8 @@ body.xl .b,body.xl .hint-btn{font-size:clamp(19px,2.2vw,25px);padding:11px 22px}
   </div>
 </div>
 
+<div class="audio-hidden"><div id="audioPlayer"></div></div>
+
 <script src="questions.js"></script>
 <script>
 const IC={
@@ -226,6 +234,106 @@ const KEY="kaledine-viktorina-v1";
 const CU=["#e08a2c","#b32a1e","#e9c27a"];
 const $=id=>document.getElementById(id);
 let S=load();
+let audioPlayer=null,audioReady=false,audioApiLoading=false,audioApiFailed=false;
+let audioStopTimer=null,audioTickTimer=null,activeAudio=null;
+
+function setAudioStatus(message){
+  const status=$("audioStatus");
+  if(status)status.textContent="Būsena: "+message;
+}
+function clearAudioTimers(){
+  clearTimeout(audioStopTimer);
+  clearInterval(audioTickTimer);
+  audioStopTimer=null;
+  audioTickTimer=null;
+}
+function stopAudio(message="Sustabdyta."){
+  clearAudioTimers();
+  const countdown=$("audioCountdown");
+  if(countdown)countdown.textContent=(activeAudio?.durationSeconds||10)+"s";
+  if(audioReady&&audioPlayer&&typeof audioPlayer.stopVideo==="function"){
+    try{audioPlayer.stopVideo()}catch(e){}
+  }
+  setAudioStatus(message);
+}
+function startAudioCountdown(seconds){
+  clearAudioTimers();
+  let left=seconds;
+  const countdown=$("audioCountdown");
+  if(countdown)countdown.textContent=left+"s";
+  audioTickTimer=setInterval(()=>{
+    left-=1;
+    if(left>=0&&countdown)countdown.textContent=left+"s";
+  },1000);
+  audioStopTimer=setTimeout(()=>{
+    stopAudio(seconds+" sek. baigėsi – garsas automatiškai sustabdytas.");
+  },seconds*1000);
+}
+function createAudioPlayer(){
+  if(audioPlayer||!window.YT?.Player)return;
+  audioPlayer=new YT.Player("audioPlayer",{
+    width:"200",height:"200",playerVars:{rel:0,playsinline:1},
+    events:{
+      onReady:()=>{
+        audioReady=true;
+        const button=$("audioPlay");
+        if(button)button.disabled=false;
+        setAudioStatus("Paruošta. Paspausk „Groti 10 sek.“.");
+      },
+      onStateChange:event=>{
+        if(event.data===YT.PlayerState.PLAYING){
+          const duration=activeAudio?.durationSeconds||10;
+          startAudioCountdown(duration);
+          setAudioStatus("Groja "+duration+" sek. ištrauka...");
+        }else if(event.data===YT.PlayerState.ENDED){
+          stopAudio("Įrašas baigėsi.");
+        }
+      },
+      onError:event=>{
+        clearAudioTimers();
+        setAudioStatus("Grotuvo klaida ("+event.data+").");
+      }
+    }
+  });
+}
+function loadAudioApi(){
+  if(window.YT?.Player){createAudioPlayer();return}
+  if(audioApiLoading||audioApiFailed)return;
+  audioApiLoading=true;
+  window.onYouTubeIframeAPIReady=()=>{
+    audioApiLoading=false;
+    createAudioPlayer();
+  };
+  const script=document.createElement("script");
+  script.src="https://www.youtube.com/iframe_api";
+  script.onerror=()=>{
+    audioApiLoading=false;
+    audioApiFailed=true;
+    setAudioStatus("Nepavyko įkelti „YouTube“ grotuvo.");
+  };
+  document.head.appendChild(script);
+}
+function showAudioControls(audio){
+  activeAudio=audio;
+  const box=document.createElement("div");
+  box.className="audio-box";
+  box.innerHTML='<p><strong>Muzikos ištrauka:</strong> 10 sek. (video nesimato)</p><button class="b" type="button" id="audioPlay" disabled>▶ Groti 10 sek.</button><button class="b alt" type="button" id="audioStop">■ Stabdyti</button><span class="cd" id="audioCountdown">10s</span><div class="audio-status" id="audioStatus">Būsena: kraunamas garso grotuvas...</div>';
+  $("pic").appendChild(box);
+  $("audioPlay").disabled=!audioReady;
+  $("audioPlay").onclick=()=>{
+    if(!audioReady||!audioPlayer){
+      setAudioStatus("Grotuvas dar neparuoštas.");
+      return;
+    }
+    clearAudioTimers();
+    setAudioStatus("Paleidžiama nuo "+audio.startSeconds+"s...");
+    audioPlayer.loadVideoById({videoId:audio.ytId,startSeconds:audio.startSeconds});
+  };
+  $("audioStop").onclick=()=>stopAudio("Sustabdyta rankiniu būdu.");
+  loadAudioApi();
+  if(audioApiFailed)setAudioStatus("Nepavyko įkelti „YouTube“ grotuvo.");
+  else if(audioReady)setAudioStatus("Paruošta. Paspausk „Groti 10 sek.“.");
+}
 function load(){try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.d)return s}catch(e){}return{d:{}}}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 const drawn=n=>S.d[n]||[];
@@ -297,6 +405,7 @@ function draw(ci,l){
   show(ci,i);
 }
 function show(ci,i){
+  stopAudio();
   const c=QUIZ[ci],q=c.q[i];
   $("tag").textContent=`${c.name} · ${LV[q.l][1]} · ${LV[q.l][0]}`;
   $("q").textContent=q.q;
@@ -327,6 +436,7 @@ function show(ci,i){
   if(q.img){
     showImage(pic,q.img,"q-img","Klausimo nuotrauka");
   }
+  if(q.audio)showAudioControls(q.audio);
 
   const isFootball = c.icon === "ball" || /futbol/i.test(c.name) || c.name === "Istorija";
   if(isFootball){
@@ -378,6 +488,7 @@ function show(ci,i){
   window.CUR=ci;
 }
 function close(){
+  stopAudio();
   closeLightbox();
   $("ov").classList.remove("on");
   cat(window.CUR);
