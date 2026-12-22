@@ -2,6 +2,7 @@
 const QUIZ = [
 {name:"Muzika", icon:"music", q:[
  {l:1,q:"Atspėk dainą iš ištraukos.",a:"All I Want for Christmas Is You",w:["Santa Tell Me","Snowman","All I need for Christmas"],audio:{ytId:"yXQViqx6GMY",startSeconds:137,durationSeconds:10}},
+ {l:1,q:"Atspėk dainą iš ištraukos.",a:"Let it snow! Let it snow! Let it snow!",w:["Let it go","Snowman","Snowy Snow Snow"],audio:{ytId:"Rnil5LyK_B0",startSeconds:21,durationSeconds:10}},
  {l:3,q:"Atspėk dainą iš ištraukos.",a:"Do They Know It’s Christmas?",w:["Christmas in Africa","Give Love on Christmas Day","Do You Hear What I Hear?"], audio:{ytId:"XsCbFpn7fDo",startSeconds:117,durationSeconds:10}},
  {l:2,q:"Atspėk dainą iš ištraukos.“",a:"It's the Most Wonderful Time of the Year",w:["The Holiday Season","Winter Wonderland","Christmas is Coming"], audio:{ytId:"9JQU_3Mx6xY",startSeconds:30,durationSeconds:10}},
  {l:2,q:"Atspėk dainą iš ištraukos.",a:"Feliz Navidad",w:["Los campanilleros","I Wanna Wish You a Merry Christmas","Cumbia de Navidad"], audio:{ytId:"vgqBeesWH1Y",startSeconds:21,durationSeconds:10}},
