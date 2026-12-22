@@ -66,6 +66,7 @@ hintImg2:"nico.jpg",a:"Bilbao Athletic",w:["Atlético Madrid","AFC Bournemouth",
 {name:"Sveikinimai", icon:"tree", q:[
  {l:1,q:"Kokia kalba yra šis sveikinimas?",img:"https://tse1.explicit.bing.net/th/id/OIP.G_0vuzJ72D1e-KFfGadTdgHaEo?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",a:"Latvių",w:["Suomių","Estų","Prūsų"]},
  {l:1,q:"Kokia kalba yra šis sveikinimas?", img:"https://tse3.mm.bing.net/th/id/OIP.irgICbtPh5Jx3BZ6ZrjLBAHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",a:"Ispanų",w:["Rumunų","Vokiečių","Prancūzų"]},
+ {l:1,q:"Kokia kalba yra šis sveikinimas?", img:"https://www.shutterstock.com/image-photo/banner-text-joyeux-noel-french-260nw-2525254399.jpg",a:"Prancūzų",w:["Rumunų","Portugalų","Serbų"]},
  {l:2,q:"Kokia kalba yra šis sveikinimas?", img:"https://i.pinimg.com/736x/45/59/98/4559986dc2f8842931cb6434acff8d52.jpg",a:"Kroatų",w:["Lenkų","Bulgarų","Graikų"]},
  {l:2,q:"Kokia kalba yra šis sveikinimas?", img:"https://tse4.mm.bing.net/th/id/OIP.l-dzQjes3515hyPGvylF1wHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",a:"Vokiečių",w:["Danų","Švedų","Norvegų"]},
  {l:3,q:"Kokia kalba yra šis sveikinimas?", img:"https://tse1.mm.bing.net/th/id/OIP.Ga7u4FEbcnIeVgvdZnjAfAHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",a:"Kinų",w:["Japonų","Korijiečių","Tailandiečių"]},
