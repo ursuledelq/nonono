@@ -13,7 +13,7 @@ const QUIZ = [
  {l:1,q:"Kuo vardu Grinčo šuo?",a:"Maksas",w:["Reksas","Volfis","Tobis"]},
  {l:2,q:"Į kurį miestą keliauja Badis ieškoti savo tėvo filme „Elfas“?",a:"Niu Jorką",w:["Čikagą","Bostoną","Filadelfiją"]},
  {l:2,q:"Kokia pravarde vadinama vagių pora, bandanti įsilaužti į Makalisterių namus, filme „Vienas namuose“?",a:"Šlapieji banditai",w:["Purvinieji plėšikai","Durų laužytojai","Auksiniai santechnikai"]},
- {l:3,q:"Iš ko buvo pagamintas Grinčo kostiumas?",a:"Jakų kailio",w:["Ožių plaukų","Alpakos vilos","Kupranugario kailio"]},
+ {l:3,q:"Iš ko buvo pagamintas Grinčo kostiumas?",a:"Jakų kailio",w:["Ožių plaukų","Alpakų vilnos","Kupranugario kailio"]},
  {l:3,q:"Kokia yra Jacko Skellingtono pravardė Helovino miestelyje, filme „Košmaras prieš Kalėdas“?",a:"Moliūgų karalius",w:["Kalėdų vaiduoklis","Skeletų valdovas","Meduolių princas"]}
 ]},
 {name:"Futbolas", icon:"ball", q:[
